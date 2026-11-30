@@ -7,12 +7,17 @@ Le dépôt Git contient la méthode : `CLAUDE.md`, `.claude/` (agents et skills)
 
 1. **Compte** : un compte Claude (plan Team recommandé) et Claude Code installé (`npm install -g @anthropic-ai/claude-code` ou l'installeur officiel).
 2. **Cloner** le dépôt privé : `git clone <url-du-depot> creative-ai-studio && cd creative-ai-studio`.
-3. **Médias** : installer Google Drive for Desktop, accepter le partage du dossier studio, puis relier les dossiers (adapter le chemin Drive) :
+3. **Médias** : les médias sont dans le dossier Google Drive `Studio LEG1T` (contenant `assets/` et `exports/`).
+   - Installer Google Drive pour ordinateur, se connecter, et choisir « Dupliquer les fichiers » dans les préférences (Photoshop et ffmpeg ont besoin des fichiers en local).
+   - Sur drive.google.com → « Partagés avec moi » → clic droit sur `Studio LEG1T` → **Organiser → Ajouter un raccourci** → « Mon Drive ».
+   - Dans le dossier du studio cloné, créer les liens (remplacer `<compte>` par votre adresse Google) :
    ```sh
-   rm -rf assets exports
-   ln -s "$HOME/Library/CloudStorage/GoogleDrive-<compte>/Drive partagés/<studio>/assets"  assets
-   ln -s "$HOME/Library/CloudStorage/GoogleDrive-<compte>/Drive partagés/<studio>/exports" exports
+   D="$HOME/Library/CloudStorage/GoogleDrive-<compte>/My Drive/Studio LEG1T"
+   ls "$D"            # doit afficher : assets  exports
+   ln -s "$D/assets"  assets
+   ln -s "$D/exports" exports
    ```
+   - Vérifier : `ls assets/ exports/` liste les dossiers de marques et de projets.
 4. **Prérequis locaux** (voir `integrations/README.md`) :
    - Node.js 20+ pour les ponts ;
    - Photoshop 2023 (24.7.3) : seule version testée du pont `integrations/photoshop/`. Sur une autre version, refaire le test de fumée dans `exports/_integration-tests/` avant toute production ;
