@@ -1,0 +1,159 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v004/slide01_base-binome-amelioree.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v004/carrousel/01.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '00_BASE_BINOME (non modifiee)'",
+    "image placée (objet dynamique) 'SLIDE 1 binome'",
+    "groupe '01_OMBRES_PORTEES'",
+    "tache diffuse 'OMBRE silhouette 1'",
+    "tache diffuse 'OMBRE silhouette 2'",
+    "tache diffuse 'OMBRE silhouette 3'",
+    "groupe '02_COUVERTURE'",
+    "image placée (objet dynamique) 'LOGO LEG1T - original Layer 1.psd'",
+    "propriétés 'LOGO LEG1T - original Layer 1.psd'",
+    "texte 'TITRE NEW EDITION (a valider)' (DrukWide-Bold 72pt)",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "slide01_base-binome-amelioree.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "02_COUVERTURE",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "TITRE NEW EDITION (a valider)",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "NEW EDITION",
+            "font": "DrukWide-Bold",
+            "bounds": [
+              184,
+              1160,
+              896,
+              1216
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "LOGO LEG1T - original Layer 1.psd",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              445,
+              12,
+              635,
+              240
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "01_OMBRES_PORTEES",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "OMBRE silhouette 3",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 24,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              774,
+              997,
+              989,
+              1047
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "OMBRE silhouette 2",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 24,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              412,
+              1000,
+              623,
+              1050
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "OMBRE silhouette 1",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 24,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              131,
+              997,
+              265,
+              1047
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "00_BASE_BINOME (non modifiee)",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "SLIDE 1 binome",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

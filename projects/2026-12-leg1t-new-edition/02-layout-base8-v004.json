@@ -1,0 +1,93 @@
+{
+ "document": {
+  "width": 1080,
+  "height": 1350,
+  "resolution": 72,
+  "background": [
+   255,
+   255,
+   255
+  ],
+  "name": "NE_BASE_BINOME_8_v004"
+ },
+ "operations": [
+  {
+   "op": "newGroup",
+   "name": "00_BASE_BINOME (non modifiee)"
+  },
+  {
+   "op": "placeImage",
+   "name": "SLIDE 8 binome",
+   "into": "00_BASE_BINOME (non modifiee)",
+   "path": "assets/leg1t/new-edition/lookbook-binome/slide8.png",
+   "box": [
+    0,
+    0,
+    1080,
+    1350
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "newGroup",
+   "name": "01_OMBRES_PORTEES"
+  },
+  {
+   "op": "softSpot",
+   "name": "OMBRE silhouette 1",
+   "into": "01_OMBRES_PORTEES",
+   "rect": [
+    165,
+    1055,
+    246,
+    1069
+   ],
+   "feather": 7,
+   "color": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 24,
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "softSpot",
+   "name": "OMBRE silhouette 2",
+   "into": "01_OMBRES_PORTEES",
+   "rect": [
+    437,
+    1052,
+    618,
+    1066
+   ],
+   "feather": 7,
+   "color": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 24,
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "softSpot",
+   "name": "OMBRE silhouette 3",
+   "into": "01_OMBRES_PORTEES",
+   "rect": [
+    797,
+    1062,
+    994,
+    1076
+   ],
+   "feather": 7,
+   "color": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 24,
+   "blendMode": "MULTIPLY"
+  }
+ ]
+}

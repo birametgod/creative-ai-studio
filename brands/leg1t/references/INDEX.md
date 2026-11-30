@@ -1,0 +1,11 @@
+# Références visuelles — LEG1T
+
+Une ligne par référence. Les références servent à extraire des principes, pas à copier une œuvre.
+Ajout : déposer le fichier dans le sous-dossier adapté (typographie, composition, photographie, texture, lumiere, colorimetrie), puis compléter une ligne ici.
+Statut : PROPOSÉE (ajoutée par un agent ou non commentée) ou APPROUVÉE (confirmée par le fondateur). Les agents ne s'appuient que sur les références APPROUVÉES, ou signalent qu'ils utilisent une PROPOSÉE.
+
+| Fichier | Catégorie | Source / crédit | À retenir | À ne pas reprendre | Statut | Ajoutée le |
+|---|---|---|---|---|---|---|
+| composition/keepitlocal-carrousel_planche.jpg | composition | Post Instagram @keepitlocalstudio, enregistrement d'écran fourni par le fondateur (`~/Downloads/ScreenRecording_11-27-2026 19-39-15_1.MP4`). Œuvre de tiers. | Slide 1 typographique : un mot répété, des fantômes à balayage VHS, des ondes. Slides suivantes : photos d'ambiance avec le même logo au trait, centré et semi-transparent, plus une signature dessous, ce qui unifie le carrousel. | Leur logo globe, leurs textes (« KEEP IT LOCAL », « EXPERIENTIAL ») et leur mise en page à l'identique. | APPROUVÉE comme inspiration (« inspire toi de ce poste », 2026-11-27) | 2026-11-27 |
+| composition/keepitlocal-montage-sneaker_planche.jpg | composition (montage) | Post Instagram @keepitlocalstudio × anu_awonusi, enregistrement d'écran fourni par le fondateur (`~/Downloads/ScreenRecording_11-27-2026 19-44-39_1.MP4`). Œuvre de tiers. | Montage nerveux : environ 30 plans en 12 s (0,3 à 0,8 s par plan). Alternance de macros produit et de plans larges de gens dans leur environnement. Caméra à l'épaule, sourires, communauté. Aucun texte, coupe sur la musique. | Leurs images, leur musique (titre sous droits) et leur produit. | APPROUVÉE comme inspiration (« inspire toi de ça », 2026-11-27) | 2026-11-27 |
+| (capture fondateur, non archivée) | photographie / texture | Posts Instagram @buffxpng (N&B fisheye) et @igor_grushko (série « Runners » : N&B, grain extrême, flou de mouvement), captures fournies par le fondateur le 2026-11-27. Œuvres de tiers. | Grain très présent, flou de mouvement horizontal, sujets réduits à des masses sombres, fond papier gris clair. | Leurs images et leur cadrage. | APPROUVÉE comme inspiration | 2026-11-27 |

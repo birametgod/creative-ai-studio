@@ -1,0 +1,96 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v001/slide10_fin.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v001/slide10_fin.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '01_FIN'",
+    "image placée (objet dynamique) 'LOGO LEG1T - original Layer 1.psd'",
+    "propriétés 'LOGO LEG1T - original Layer 1.psd'",
+    "texte 'NEW EDITION' (DrukWide-Bold 56pt)",
+    "texte 'DM' (Gotham-Bold 34pt)",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "slide10_fin.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "01_FIN",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "DM",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "DM @shoplegitstoree",
+            "font": "Gotham-Bold",
+            "bounds": [
+              351,
+              995,
+              731,
+              1026
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "NEW EDITION",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "NEW EDITION",
+            "font": "DrukWide-Bold",
+            "bounds": [
+              263,
+              887,
+              817,
+              931
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "LOGO LEG1T - original Layer 1.psd",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              290,
+              250,
+              790,
+              850
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

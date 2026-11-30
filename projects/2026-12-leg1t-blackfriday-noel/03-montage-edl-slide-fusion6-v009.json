@@ -1,0 +1,125 @@
+{
+ "slide": "slide_fusion6 v009 (IMG_7299 réduit à 2 plans)",
+ "grille": "100 BPM (0,6 / 0,3 s)",
+ "sources": "IMG_9064, IMG_7299, IMG_1507, IMG_9100, IMG_9073, IMG_1544 (ajoutées 2026-11-29)",
+ "shots": [
+  {
+   "id": "E2",
+   "src": "exports/videos/IMG_9073.MOV",
+   "in": 0.3,
+   "dur": 0.6,
+   "crop": "1440:1800:0:60",
+   "conv": "sdr",
+   "note": "rondins large — plan d'ouverture (demande fondateur)"
+  },
+  {
+   "id": "A1",
+   "src": "exports/videos/IMG_9064.MOV",
+   "in": 0.5,
+   "dur": 0.6,
+   "crop": "1440:1800:0:60",
+   "conv": "sdr",
+   "note": "pont, lac, 4 poses"
+  },
+  {
+   "id": "B1",
+   "src": "exports/videos/IMG_7299.MOV",
+   "in": 9.3,
+   "dur": 0.6,
+   "crop": "1080:1350:0:380",
+   "conv": "hlg",
+   "note": "colonnes, rire"
+  },
+  {
+   "id": "C1",
+   "src": "exports/videos/IMG_1507.mov",
+   "in": 3.9,
+   "dur": 0.6,
+   "crop": "576:720:250:0",
+   "conv": "hlg",
+   "note": "grotte, face, médaillon"
+  },
+  {
+   "id": "D1",
+   "src": "exports/videos/IMG_9100.MOV",
+   "in": 0.5,
+   "dur": 0.6,
+   "crop": "1440:1800:0:120",
+   "conv": "sdr",
+   "note": "groupe allongé, herbe"
+  },
+  {
+   "id": "C2",
+   "src": "exports/videos/IMG_1507.mov",
+   "in": 7.5,
+   "dur": 0.6,
+   "crop": "576:720:100:0",
+   "conv": "hlg",
+   "note": "dos, symbole"
+  },
+  {
+   "id": "A4",
+   "src": "exports/videos/IMG_9064.MOV",
+   "in": 1.8,
+   "dur": 0.6,
+   "crop": "864:1080:576:600",
+   "conv": "sdr",
+   "note": "pont serré droite, t-shirt imprimé (remplace IMG_1544, trop lointain)"
+  },
+  {
+   "id": "D2",
+   "src": "exports/videos/IMG_9100.MOV",
+   "in": 3.5,
+   "dur": 0.3,
+   "crop": "1152:1440:144:480",
+   "conv": "sdr",
+   "note": "herbe serré"
+  },
+  {
+   "id": "A2",
+   "src": "exports/videos/IMG_9064.MOV",
+   "in": 3.0,
+   "dur": 0.3,
+   "crop": "864:1080:250:650",
+   "conv": "sdr",
+   "note": "pont serré"
+  },
+  {
+   "id": "E1",
+   "src": "exports/videos/IMG_9073.MOV",
+   "in": 1.0,
+   "dur": 0.6,
+   "crop": "864:1080:0:640",
+   "conv": "sdr",
+   "note": "rondins, serré gauche"
+  },
+  {
+   "id": "C3",
+   "src": "exports/videos/IMG_1507.mov",
+   "in": 9.9,
+   "dur": 0.6,
+   "crop": "576:720:130:0",
+   "conv": "hlg",
+   "note": "dos, marche"
+  },
+  {
+   "id": "B4",
+   "src": "exports/videos/IMG_7299.MOV",
+   "in": 16.4,
+   "dur": 0.6,
+   "crop": "1080:1350:0:380",
+   "conv": "hlg",
+   "note": "dos imprimé Adinkra"
+  },
+  {
+   "id": "A3",
+   "src": "exports/videos/IMG_9064.MOV",
+   "in": 3.8,
+   "dur": 1.2,
+   "crop": "1440:1800:0:60",
+   "conv": "sdr",
+   "note": "finale pont large"
+  }
+ ],
+ "ecartes": "IMG_1544 : groupe de dos et trop loin, écarté après planche de test ; B2 (danse) et B3 (colonnes groupe) retirés en v009 : IMG_7299 revenait trop (fondateur)"
+}

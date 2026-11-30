@@ -1,0 +1,132 @@
+{
+ "document": {
+  "width": 1080,
+  "height": 1350,
+  "resolution": 72,
+  "background": [
+   255,
+   255,
+   255
+  ],
+  "name": "NE_BASE_BINOME_1_v004"
+ },
+ "operations": [
+  {
+   "op": "newGroup",
+   "name": "00_BASE_BINOME (non modifiee)"
+  },
+  {
+   "op": "placeImage",
+   "name": "SLIDE 1 binome",
+   "into": "00_BASE_BINOME (non modifiee)",
+   "path": "assets/leg1t/new-edition/lookbook-binome/slide1.png",
+   "box": [
+    0,
+    0,
+    1080,
+    1350
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "newGroup",
+   "name": "01_OMBRES_PORTEES"
+  },
+  {
+   "op": "softSpot",
+   "name": "OMBRE silhouette 1",
+   "into": "01_OMBRES_PORTEES",
+   "rect": [
+    145,
+    1015,
+    251,
+    1029
+   ],
+   "feather": 7,
+   "color": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 24,
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "softSpot",
+   "name": "OMBRE silhouette 2",
+   "into": "01_OMBRES_PORTEES",
+   "rect": [
+    426,
+    1018,
+    609,
+    1032
+   ],
+   "feather": 7,
+   "color": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 24,
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "softSpot",
+   "name": "OMBRE silhouette 3",
+   "into": "01_OMBRES_PORTEES",
+   "rect": [
+    788,
+    1015,
+    975,
+    1029
+   ],
+   "feather": 7,
+   "color": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 24,
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "newGroup",
+   "name": "02_COUVERTURE"
+  },
+  {
+   "op": "placeImage",
+   "name": "LOGO LEG1T - original Layer 1.psd",
+   "into": "02_COUVERTURE",
+   "path": "brands/leg1t/logos/Layer 1.psd",
+   "box": [
+    445,
+    12,
+    635,
+    240
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "setProps",
+   "layer": "LOGO LEG1T - original Layer 1.psd",
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "addText",
+   "name": "TITRE NEW EDITION (a valider)",
+   "into": "02_COUVERTURE",
+   "text": "NEW EDITION",
+   "font": "DrukWide-Bold",
+   "size": 72,
+   "tracking": 0,
+   "justification": "center",
+   "x": 540,
+   "y": 1215,
+   "color": [
+    20,
+    20,
+    20
+   ]
+  }
+ ]
+}

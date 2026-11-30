@@ -1,0 +1,15 @@
+# Journal des retours artistiques — LEG1T × ATéMiT (collaboration)
+
+Chaque retour du fondateur est consigné tel quel, sans généralisation.
+- **Portée PONCTUEL** (par défaut) : vaut pour ce projet et cette version uniquement.
+- **Portée PROPOSITION DE RÈGLE** : l'agent pense que le retour pourrait devenir permanent. Il le propose au fondateur, sans l'appliquer ailleurs tant que celui-ci n'a pas validé.
+- Une proposition validée est recopiée dans `validated-rules.md` avec sa date, et l'entrée passe à **RÈGLE VALIDÉE → R-xxx**. Une proposition refusée passe à **REFUSÉE**.
+
+| Date | Projet / version | Retour (verbatim) | Interprétation de l'agent | Portée | Statut |
+|---|---|---|---|---|---|
+| 2026-11-27 | 2026-12-popup-createurs / affiche v0 (fondateur) | « voilà l'affiche que j'ai fait récemment mais c'est à améliorer » | Le fondateur souhaite une version améliorée de sa v0, sans préciser les points ; la v0 sert de base de contenu (textes, palette de campagne). | PONCTUEL | Consigné |
+| 2026-11-27 | 2026-12-popup-createurs / v003 | « c'est nice mais c'est pas encore ce que je veux, déjà il faut enlever les traits et faut que le pop up createurs soit écrit de cette manière [v0] et je préfère le background de cette photo, inspire toi vraiment de cette photo comme base » | 1) supprimer les filets séparateurs ; 2) titre POP-UP CRÉATEURS en trame de points comme la v0 ; 3) fond texturé de la v0 ; 4) la v0 devient la base de composition | PONCTUEL (projet) — « pas de filets séparateurs » pourrait devenir une PROPOSITION DE RÈGLE : à demander | Consigné |
+| 2026-11-27 | 2026-12-popup-createurs / post brouillon (v0 ou dérivé) | Retour EXTERNE (commentaire Instagram, tiers), transmis par le fondateur : « C'est confusing le fait qu'il y ait la mention du pack. Si c'est multimarques et multiproduits je garderais le big highlight du -30% et Atemit de son côté fait une com complémentaire sur son pack, legit de son côté sur whatever et etcétéra. Mais for the main message keep it simple and straight » / « Vous vendez que du Atemit ce jour-là ? » | Deux offres en concurrence ; offres non attribuées, donc le pack fait croire à un événement ATéMiT seul. | PONCTUEL (retour tiers, non adopté par le fondateur) | Consigné |
+| 2026-11-27 | 2026-12-popup-createurs / brief | Fondateur : « le -30% s'applique qu'à LEG1T et le pack qu'à Atemit » | Fait commercial : -30% = LEG1T uniquement ; pack ceinture + boxer + marcel = 100 € = ATéMiT uniquement. « SUR TOUTE LA SÉLECTION » présenté seul est donc trompeur. | Fait de brief (projet) | Consigné |
+| 2026-11-27 | 2026-12-popup-createurs / v007 | Fondateur : « B, for 2 kultur c'est l'organisateur » | Option B : offres signées, colonne LEG1T (-30%) et colonne ATéMiT (pack), à poids égal ; FOR 2 KULTUR présenté comme organisateur (formule « présente », proposition de l'agent à confirmer sur la v007). | PONCTUEL (projet) | Consigné |
+| 2026-11-27 | 2026-12-popup-createurs / v009 | « là j'aime bien , c'est plus clair » | Approbation de la v009 ; aperçu archivé dans approved-designs. | PONCTUEL | Consigné |

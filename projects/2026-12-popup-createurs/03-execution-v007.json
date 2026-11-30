@@ -1,0 +1,648 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-popup-createurs/v007/popup-createurs_1080x1350_v007.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-popup-createurs/v007/popup-createurs_1080x1350_v007_preview.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '01_FOND'",
+    "tache diffuse 'HALO CENTRE'",
+    "calque pixel 'TEXTURE TRAME H'",
+    "filtre noise 30 sur 'TEXTURE TRAME H'",
+    "filtre motionBlur 6 sur 'TEXTURE TRAME H'",
+    "propriétés 'TEXTURE TRAME H'",
+    "calque pixel 'TEXTURE TRAME V'",
+    "filtre noise 30 sur 'TEXTURE TRAME V'",
+    "filtre motionBlur 6 sur 'TEXTURE TRAME V'",
+    "propriétés 'TEXTURE TRAME V'",
+    "calque pixel 'TEXTURE MARBRURE'",
+    "filtre noise 40 sur 'TEXTURE MARBRURE'",
+    "filtre gaussianBlur 2.5 sur 'TEXTURE MARBRURE'",
+    "propriétés 'TEXTURE MARBRURE'",
+    "groupe '02_ORGANISATEUR'",
+    "groupe 'LOGO_FOR_2_KULTUR'",
+    "image placée (objet dynamique) 'LOGO FOR 2 KULTUR - extrait v0 (provisoire)'",
+    "texte 'PRESENTE (formule a valider)' (Gotham-Bold 22pt)",
+    "groupe '03_TITRE_TRAME'",
+    "texte 'TITRE L1 POP-UP' (Futura-Bold 139pt)",
+    "texte 'TITRE L2 CREATEURS' (Futura-Bold 139pt)",
+    "masque trame (r=8, gris 215, trous) sur '03_TITRE_TRAME'",
+    "objet dynamique 'TITRE (objet dynamique)' (depuis '03_TITRE_TRAME')",
+    "filtre ripple 40 sur 'TITRE (objet dynamique)'",
+    "groupe '04_ONDES'",
+    "cercles 'ONDES r40 (4px)' (1)",
+    "cercles 'ONDES r67-93 (6px)' (2)",
+    "cercles 'ONDES r120-174 (8px)' (3)",
+    "cercles 'ONDES r200-307 (10px)' (5)",
+    "cercles 'ONDES r334-387 (11px)' (3)",
+    "masque rectangulaire sur '04_ONDES'",
+    "groupe '05_OFFRES'",
+    "groupe 'OFFRE_LEG1T'",
+    "groupe 'LOGO_LEG1T_MONO'",
+    "image placée (objet dynamique) 'LOGO LEG1T - original Layer 1.psd'",
+    "réglage Inverser 'INVERSER LEG1T (logo blanc)' (écrêté)",
+    "couleur unie 'TEINTE JAUNE LEG1T (a valider)' (écrêtée)",
+    "propriétés 'LOGO_LEG1T_MONO'",
+    "texte 'OFFRE LEG1T -30%' (Futura-CondensedExtraBold 180pt)",
+    "objet dynamique 'OFFRE LEG1T -30% (objet dynamique)' (depuis 'OFFRE LEG1T -30%')",
+    "filtre ripple 25 sur 'OFFRE LEG1T -30% (objet dynamique)'",
+    "texte 'OFFRE LEG1T SUR TOUTE LA SELECTION' (Gotham-Bold 25pt)",
+    "groupe 'OFFRE_ATEMIT'",
+    "groupe 'LOGO_ATEMIT'",
+    "image placée (objet dynamique) 'LOGO ATEMIT - original unnamed.png'",
+    "couleur unie 'TEINTE JAUNE ATEMIT (a valider)' (écrêtée)",
+    "groupe 'PACK_ETIQUETTE'",
+    "aplat 'PACK aplat'",
+    "texte 'PACK texte' (Gotham-BoldItalic 28pt)",
+    "texte 'PACK liste' (Gotham-Bold 22pt)",
+    "texte 'PRIX = 100 EUR' (Futura-CondensedExtraBold 128pt)",
+    "objet dynamique 'PRIX = 100 EUR (objet dynamique)' (depuis 'PRIX = 100 EUR')",
+    "filtre ripple 25 sur 'PRIX = 100 EUR (objet dynamique)'",
+    "texte 'LE JOUR-J' (Gotham-Bold 25pt)",
+    "groupe '06_DATE'",
+    "texte 'DATE L1 SAMEDI' (Gotham-Bold 47pt)",
+    "texte 'DATE L2 05 DECEMBRE' (Gotham-Bold 47pt)",
+    "texte 'HORAIRE' (Gotham-Bold 62pt)",
+    "groupe '07_LIEU'",
+    "texte 'LIEU TITI PALACIO' (Gotham-Bold 44pt)",
+    "texte 'ADRESSE L1' (Gotham-Bold 28pt)",
+    "texte 'ADRESSE L2' (Gotham-Bold 28pt)",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "popup-createurs_1080x1350_v007.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "07_LIEU",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "ADRESSE L2",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "75004 PARIS",
+            "font": "Gotham-Bold",
+            "bounds": [
+              621,
+              1253,
+              807,
+              1274
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "ADRESSE L1",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "17 BOULEVARD MORLAND",
+            "font": "Gotham-Bold",
+            "bounds": [
+              621,
+              1218,
+              1001,
+              1239
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "LIEU TITI PALACIO",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "TITI PALACIO",
+            "font": "Gotham-Bold",
+            "bounds": [
+              116,
+              1229,
+              447,
+              1262
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "06_DATE",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "HORAIRE",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "11H – 18H",
+            "font": "Gotham-Bold",
+            "bounds": [
+              621,
+              1107,
+              926,
+              1152
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "DATE L2 05 DECEMBRE",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "05 DÉCEMBRE",
+            "font": "Gotham-Bold",
+            "bounds": [
+              116,
+              1128,
+              515,
+              1173
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "DATE L1 SAMEDI",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "SAMEDI",
+            "font": "Gotham-Bold",
+            "bounds": [
+              115,
+              1085,
+              328,
+              1120
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "05_OFFRES",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "OFFRE_ATEMIT",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "PASSTHROUGH",
+            "children": [
+              {
+                "name": "LE JOUR-J",
+                "kind": "text",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "text": "LE JOUR-J",
+                "font": "Gotham-Bold",
+                "bounds": [
+                  717,
+                  1022,
+                  866,
+                  1041
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PRIX = 100 EUR (objet dynamique)",
+                "kind": "smartobject",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  566,
+                  890,
+                  1015,
+                  993
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PACK liste",
+                "kind": "text",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "text": "CEINTURE + BOXER + MARCEL",
+                "font": "Gotham-Bold",
+                "bounds": [
+                  606,
+                  877,
+                  975,
+                  894
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PACK_ETIQUETTE",
+                "kind": "group",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "PASSTHROUGH",
+                "children": [
+                  {
+                    "name": "PACK texte",
+                    "kind": "text",
+                    "visible": true,
+                    "opacity": 100,
+                    "blendMode": "NORMAL",
+                    "text": "PACK",
+                    "font": "Gotham-BoldItalic",
+                    "bounds": [
+                      749,
+                      825,
+                      833,
+                      846
+                    ],
+                    "hasLayerMask": false
+                  },
+                  {
+                    "name": "PACK aplat",
+                    "kind": "normal",
+                    "visible": true,
+                    "opacity": 100,
+                    "blendMode": "NORMAL",
+                    "bounds": [
+                      715,
+                      818,
+                      865,
+                      852
+                    ],
+                    "hasLayerMask": false
+                  }
+                ]
+              },
+              {
+                "name": "LOGO_ATEMIT",
+                "kind": "group",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "PASSTHROUGH",
+                "children": [
+                  {
+                    "name": "TEINTE JAUNE ATEMIT (a valider)",
+                    "kind": "solidfill",
+                    "visible": true,
+                    "opacity": 100,
+                    "blendMode": "NORMAL",
+                    "bounds": [
+                      0,
+                      0,
+                      1080,
+                      1350
+                    ],
+                    "hasLayerMask": true
+                  },
+                  {
+                    "name": "LOGO ATEMIT - original unnamed.png",
+                    "kind": "smartobject",
+                    "visible": true,
+                    "opacity": 100,
+                    "blendMode": "NORMAL",
+                    "bounds": [
+                      701,
+                      684,
+                      879,
+                      802
+                    ],
+                    "hasLayerMask": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "OFFRE_LEG1T",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "PASSTHROUGH",
+            "children": [
+              {
+                "name": "OFFRE LEG1T SUR TOUTE LA SELECTION",
+                "kind": "text",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "text": "SUR TOUTE LA SÉLECTION",
+                "font": "Gotham-Bold",
+                "bounds": [
+                  97,
+                  1016,
+                  485,
+                  1041
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "OFFRE LEG1T -30% (objet dynamique)",
+                "kind": "smartobject",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  88,
+                  848,
+                  486,
+                  995
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "LOGO_LEG1T_MONO",
+                "kind": "group",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "SCREEN",
+                "children": [
+                  {
+                    "name": "TEINTE JAUNE LEG1T (a valider)",
+                    "kind": "solidfill",
+                    "visible": true,
+                    "opacity": 100,
+                    "blendMode": "MULTIPLY",
+                    "bounds": [
+                      0,
+                      0,
+                      1080,
+                      1350
+                    ],
+                    "hasLayerMask": true
+                  },
+                  {
+                    "name": "INVERSER LEG1T (logo blanc)",
+                    "kind": "inversion",
+                    "visible": true,
+                    "opacity": 100,
+                    "blendMode": "NORMAL",
+                    "bounds": [
+                      0,
+                      0,
+                      1080,
+                      1350
+                    ],
+                    "hasLayerMask": true
+                  },
+                  {
+                    "name": "LOGO LEG1T - original Layer 1.psd",
+                    "kind": "smartobject",
+                    "visible": true,
+                    "opacity": 100,
+                    "blendMode": "NORMAL",
+                    "bounds": [
+                      177,
+                      600,
+                      403,
+                      871
+                    ],
+                    "hasLayerMask": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "04_ONDES",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "ONDES r334-387 (11px)",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              148,
+              226,
+              932,
+              1010
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "ONDES r200-307 (10px)",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              228,
+              306,
+              852,
+              930
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "ONDES r120-174 (8px)",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              362,
+              440,
+              718,
+              796
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "ONDES r67-93 (6px)",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              444,
+              522,
+              636,
+              714
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "ONDES r40 (4px)",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              498,
+              576,
+              582,
+              660
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "TITRE (objet dynamique)",
+        "kind": "smartobject",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          129,
+          243,
+          951,
+          508
+        ],
+        "hasLayerMask": false
+      },
+      {
+        "name": "02_ORGANISATEUR",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "PRESENTE (formule a valider)",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "PRÉSENTE",
+            "font": "Gotham-Bold",
+            "bounds": [
+              459,
+              183,
+              639,
+              205
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "LOGO_FOR_2_KULTUR",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "PASSTHROUGH",
+            "children": [
+              {
+                "name": "LOGO FOR 2 KULTUR - extrait v0 (provisoire)",
+                "kind": "smartobject",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  456,
+                  33,
+                  625,
+                  154
+                ],
+                "hasLayerMask": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "01_FOND",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "TEXTURE MARBRURE",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 25,
+            "blendMode": "SOFTLIGHT",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "TEXTURE TRAME V",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 45,
+            "blendMode": "OVERLAY",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "TEXTURE TRAME H",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 45,
+            "blendMode": "OVERLAY",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "HALO CENTRE",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 70,
+            "blendMode": "NORMAL",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

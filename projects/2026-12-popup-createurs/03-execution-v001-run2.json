@@ -1,0 +1,665 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-popup-createurs/v001/popup-createurs_1080x1350_v001.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-popup-createurs/v001/popup-createurs_1080x1350_v001_preview.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '02_TEXTURE'",
+    "calque pixel 'GRAIN (bruit mono)'",
+    "filtre noise 12 sur 'GRAIN (bruit mono)'",
+    "filtre gaussianBlur 0.4 sur 'GRAIN (bruit mono)'",
+    "propriétés 'GRAIN (bruit mono)'",
+    "groupe '03_TITRE'",
+    "texte 'TITRE L1 POP-UP' (HelveticaNeue-CondensedBlack 313.3pt)",
+    "texte 'TITRE L2 CREATEURS' (HelveticaNeue-CondensedBlack 200.4pt)",
+    "groupe '04_OFFRES'",
+    "texte 'OFFRE -30%' (HelveticaNeue-CondensedBlack 132pt)",
+    "texte 'OFFRE SUR TOUTE LA SELECTION' (HelveticaNeue-Medium 28pt)",
+    "texte 'PACK etiquette' (MonumentExtended-Regular 24pt)",
+    "texte 'PACK liste produits' (HelveticaNeue-CondensedBold 36pt)",
+    "groupe 'CADRE_PRIX'",
+    "aplat 'CADRE PRIX haut'",
+    "aplat 'CADRE PRIX bas'",
+    "aplat 'CADRE PRIX gauche'",
+    "aplat 'CADRE PRIX droite'",
+    "texte 'PACK prix = 100 EUR' (HelveticaNeue-CondensedBlack 84pt)",
+    "texte 'LE JOUR-J etiquette' (MonumentExtended-Regular 24pt)",
+    "groupe '05_INFOS'",
+    "texte 'INFO DATE' (HelveticaNeue-CondensedBold 50pt)",
+    "texte 'INFO HORAIRE' (HelveticaNeue-CondensedBold 50pt)",
+    "texte 'INFO LIEU' (HelveticaNeue-CondensedBold 50pt)",
+    "texte 'INFO ADRESSE L1' (HelveticaNeue-Medium 26pt)",
+    "texte 'INFO ADRESSE L2' (HelveticaNeue-Medium 26pt)",
+    "groupe '06_FILETS'",
+    "aplat 'FILET H1 titre-offres'",
+    "aplat 'FILET V offres'",
+    "aplat 'FILET H2 offres-infos'",
+    "aplat 'FILET H3 infos-logos'",
+    "groupe '07_PARTENAIRES'",
+    "texte 'LIGNE PARTENAIRES' (MonumentExtended-Regular 22pt)",
+    "groupe 'PLACEHOLDER_FOR_2_KULTUR'",
+    "aplat 'PLACEHOLDER cadre haut'",
+    "aplat 'PLACEHOLDER cadre bas'",
+    "aplat 'PLACEHOLDER cadre gauche'",
+    "aplat 'PLACEHOLDER cadre droite'",
+    "texte '[LOGO FOR 2 KULTUR À FOURNIR]' (HelveticaNeue-CondensedBold 22pt)",
+    "groupe 'LOGO_ATEMIT'",
+    "image placée (objet dynamique) 'LOGO ATEMIT - original unnamed.png'",
+    "couleur unie 'TEINTE JAUNE ATEMIT (a valider)' (écrêtée)",
+    "groupe 'LOGO_LEG1T_MONO'",
+    "image placée (objet dynamique) 'LOGO LEG1T - original Layer 1.psd'",
+    "réglage Inverser 'INVERSER LEG1T (logo blanc)' (écrêté)",
+    "couleur unie 'TEINTE JAUNE LEG1T (a valider)' (écrêtée)",
+    "propriétés 'LOGO_LEG1T_MONO'",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "popup-createurs_1080x1350_v001.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "07_PARTENAIRES",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "LOGO_LEG1T_MONO",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "SCREEN",
+            "children": [
+              {
+                "name": "TEINTE JAUNE LEG1T (a valider)",
+                "kind": "solidfill",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "MULTIPLY",
+                "bounds": [
+                  0,
+                  0,
+                  1080,
+                  1350
+                ],
+                "hasLayerMask": true
+              },
+              {
+                "name": "INVERSER LEG1T (logo blanc)",
+                "kind": "inversion",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  0,
+                  0,
+                  1080,
+                  1350
+                ],
+                "hasLayerMask": true
+              },
+              {
+                "name": "LOGO LEG1T - original Layer 1.psd",
+                "kind": "smartobject",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  831,
+                  1102,
+                  1032,
+                  1343
+                ],
+                "hasLayerMask": false
+              }
+            ]
+          },
+          {
+            "name": "LOGO_ATEMIT",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "PASSTHROUGH",
+            "children": [
+              {
+                "name": "TEINTE JAUNE ATEMIT (a valider)",
+                "kind": "solidfill",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  0,
+                  0,
+                  1080,
+                  1350
+                ],
+                "hasLayerMask": true
+              },
+              {
+                "name": "LOGO ATEMIT - original unnamed.png",
+                "kind": "smartobject",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  566,
+                  1186,
+                  675,
+                  1258
+                ],
+                "hasLayerMask": false
+              }
+            ]
+          },
+          {
+            "name": "PLACEHOLDER_FOR_2_KULTUR",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "PASSTHROUGH",
+            "children": [
+              {
+                "name": "[LOGO FOR 2 KULTUR À FOURNIR]",
+                "kind": "text",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "text": "[LOGO FOR 2 KULTUR À FOURNIR]",
+                "font": "HelveticaNeue-CondensedBold",
+                "bounds": [
+                  86,
+                  1210,
+                  372,
+                  1234
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PLACEHOLDER cadre droite",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  392,
+                  1186,
+                  394,
+                  1258
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PLACEHOLDER cadre gauche",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  64,
+                  1186,
+                  66,
+                  1258
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PLACEHOLDER cadre bas",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  64,
+                  1256,
+                  394,
+                  1258
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PLACEHOLDER cadre haut",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  64,
+                  1186,
+                  394,
+                  1188
+                ],
+                "hasLayerMask": false
+              }
+            ]
+          },
+          {
+            "name": "LIGNE PARTENAIRES",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "FOR 2 KULTUR® × ATéMiT® × LEG1T®",
+            "font": "MonumentExtended-Regular",
+            "bounds": [
+              64,
+              67,
+              632,
+              87
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "06_FILETS",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "FILET H3 infos-logos",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              64,
+              1153,
+              1016,
+              1155
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "FILET H2 offres-infos",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              64,
+              944,
+              1016,
+              946
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "FILET V offres",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              539,
+              646,
+              541,
+              894
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "FILET H1 titre-offres",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              64,
+              594,
+              1016,
+              596
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "05_INFOS",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "INFO ADRESSE L2",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "75004 PARIS",
+            "font": "HelveticaNeue-Medium",
+            "bounds": [
+              575,
+              1084,
+              734,
+              1104
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "INFO ADRESSE L1",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "17 BOULEVARD MORLAND",
+            "font": "HelveticaNeue-Medium",
+            "bounds": [
+              575,
+              1052,
+              915,
+              1072
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "INFO LIEU",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "TITI PALACIO",
+            "font": "HelveticaNeue-CondensedBold",
+            "bounds": [
+              575,
+              995,
+              830,
+              1033
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "INFO HORAIRE",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "11H – 18H",
+            "font": "HelveticaNeue-CondensedBold",
+            "bounds": [
+              64,
+              1067,
+              261,
+              1104
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "INFO DATE",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "SAMEDI 05 DÉCEMBRE",
+            "font": "HelveticaNeue-CondensedBold",
+            "bounds": [
+              64,
+              987,
+              511,
+              1033
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "04_OFFRES",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "LE JOUR-J etiquette",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "LE JOUR-J",
+            "font": "MonumentExtended-Regular",
+            "bounds": [
+              576,
+              877,
+              773,
+              895
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "PACK prix = 100 EUR",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "= 100 €",
+            "font": "HelveticaNeue-CondensedBlack",
+            "bounds": [
+              602,
+              762,
+              865,
+              823
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "CADRE_PRIX",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "PASSTHROUGH",
+            "children": [
+              {
+                "name": "CADRE PRIX droite",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  889,
+                  735,
+                  891,
+                  849
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "CADRE PRIX gauche",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  576,
+                  735,
+                  578,
+                  849
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "CADRE PRIX bas",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  576,
+                  847,
+                  891,
+                  849
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "CADRE PRIX haut",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  576,
+                  735,
+                  891,
+                  737
+                ],
+                "hasLayerMask": false
+              }
+            ]
+          },
+          {
+            "name": "PACK liste produits",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "CEINTURE + BOXER + MARCEL",
+            "font": "HelveticaNeue-CondensedBold",
+            "bounds": [
+              576,
+              684,
+              1009,
+              712
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "PACK etiquette",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "PACK",
+            "font": "MonumentExtended-Regular",
+            "bounds": [
+              576,
+              646,
+              667,
+              664
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "OFFRE SUR TOUTE LA SELECTION",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "SUR TOUTE LA SÉLECTION",
+            "font": "HelveticaNeue-Medium",
+            "bounds": [
+              64,
+              767,
+              438,
+              794
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "OFFRE -30%",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "-30%",
+            "font": "HelveticaNeue-CondensedBlack",
+            "bounds": [
+              63,
+              647,
+              347,
+              743
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "03_TITRE",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "TITRE L2 CREATEURS",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "CRÉATEURS",
+            "font": "HelveticaNeue-CondensedBlack",
+            "bounds": [
+              63,
+              363,
+              1006,
+              549
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "TITRE L1 POP-UP",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "POP-UP",
+            "font": "HelveticaNeue-CondensedBlack",
+            "bounds": [
+              63,
+              122,
+              1017,
+              354
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "02_TEXTURE",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "GRAIN (bruit mono)",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 30,
+            "blendMode": "OVERLAY",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "document": {
+  "width": 1080,
+  "height": 1350,
+  "resolution": 72,
+  "background": [
+   255,
+   255,
+   255
+  ],
+  "name": "NE_SLIDE7_v005"
+ },
+ "operations": [
+  {
+   "op": "newGroup",
+   "name": "00_BASE_BINOME (nettete legere, positions inchangees)"
+  },
+  {
+   "op": "placeImage",
+   "name": "SLIDE 7 binome (unsharp 0.6)",
+   "into": "00_BASE_BINOME (nettete legere, positions inchangees)",
+   "path": "assets/derived/leg1t/new-edition/slide7_net.png",
+   "box": [
+    0,
+    0,
+    1080,
+    1350
+   ],
+   "fit": "contain"
+  }
+ ]
+}

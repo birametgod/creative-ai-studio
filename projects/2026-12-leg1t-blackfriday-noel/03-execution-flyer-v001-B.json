@@ -1,0 +1,289 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-blackfriday-noel/v001/carrousel-B/slide01_flyer_1080x1350_B.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-blackfriday-noel/v001/carrousel-B/slide01_flyer_1080x1350_B.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '02_TEXTURE'",
+    "calque pixel 'GRAIN ANALOGIQUE'",
+    "filtre noise 12 sur 'GRAIN ANALOGIQUE'",
+    "filtre gaussianBlur 0.4 sur 'GRAIN ANALOGIQUE'",
+    "propriétés 'GRAIN ANALOGIQUE'",
+    "groupe '03_TYPOGRAPHIE'",
+    "texte 'N2 BLACK FRIDAY & NOEL' (DrukWide-Bold 49pt)",
+    "texte 'N1 -30% FANTOME HAUT' (DrukWide-Bold 210pt)",
+    "masque trame (r=4, gris 110) sur 'N1 -30% FANTOME HAUT'",
+    "objet dynamique 'N1 -30% FANTOME HAUT (objet dynamique)' (depuis 'N1 -30% FANTOME HAUT')",
+    "filtre motionBlur 14 sur 'N1 -30% FANTOME HAUT (objet dynamique)'",
+    "propriétés 'N1 -30% FANTOME HAUT (objet dynamique)'",
+    "texte 'N1 -30%' (DrukWide-Bold 210pt)",
+    "objet dynamique 'N1 -30% (objet dynamique)' (depuis 'N1 -30%')",
+    "filtre ripple 20 sur 'N1 -30% (objet dynamique)'",
+    "groupe 'SIGNAL_ONDES'",
+    "cercles 'SIGNAL ondes r84-414 (5px)' (16)",
+    "masque rectangulaire sur 'SIGNAL_ONDES'",
+    "texte 'N1 -30% FANTOME BAS' (DrukWide-Bold 210pt)",
+    "masque trame (r=4, gris 110) sur 'N1 -30% FANTOME BAS'",
+    "objet dynamique 'N1 -30% FANTOME BAS (objet dynamique)' (depuis 'N1 -30% FANTOME BAS')",
+    "filtre motionBlur 14 sur 'N1 -30% FANTOME BAS (objet dynamique)'",
+    "propriétés 'N1 -30% FANTOME BAS (objet dynamique)'",
+    "texte 'N3 SUR TOUS NOS PRODUITS' (HelveticaNeue-Bold 36pt)",
+    "texte 'N3 JUSQU'AU 31 DECEMBRE' (HelveticaNeue-Bold 36pt)",
+    "texte 'N4 DM @shoplegitstoree' (HelveticaNeue-Bold 31pt)",
+    "groupe '04_LOGO'",
+    "groupe 'LOGO_LEG1T_MONO'",
+    "image placée (objet dynamique) 'LOGO LEG1T - original Layer 1.psd'",
+    "réglage Inverser 'INVERSER LEG1T (logo blanc)' (écrêté)",
+    "couleur unie 'TEINTE JAUNE LEG1T (a valider)' (écrêtée)",
+    "propriétés 'LOGO_LEG1T_MONO'",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "slide01_flyer_1080x1350_B.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "04_LOGO",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "LOGO_LEG1T_MONO",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "SCREEN",
+            "children": [
+              {
+                "name": "TEINTE JAUNE LEG1T (a valider)",
+                "kind": "solidfill",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "MULTIPLY",
+                "bounds": [
+                  0,
+                  0,
+                  1080,
+                  1350
+                ],
+                "hasLayerMask": true
+              },
+              {
+                "name": "INVERSER LEG1T (logo blanc)",
+                "kind": "inversion",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  0,
+                  0,
+                  1080,
+                  1350
+                ],
+                "hasLayerMask": true
+              },
+              {
+                "name": "LOGO LEG1T - original Layer 1.psd",
+                "kind": "smartobject",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  428,
+                  -19,
+                  652,
+                  249
+                ],
+                "hasLayerMask": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "03_TYPOGRAPHIE",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "N4 DM @shoplegitstoree",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "DM @shoplegitstoree",
+            "font": "HelveticaNeue-Bold",
+            "bounds": [
+              379,
+              1233,
+              703,
+              1262
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "N3 JUSQU'AU 31 DECEMBRE",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "JUSQU’AU 31 DÉCEMBRE",
+            "font": "HelveticaNeue-Bold",
+            "bounds": [
+              300,
+              1117,
+              780,
+              1155
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "N3 SUR TOUS NOS PRODUITS",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "SUR TOUS NOS PRODUITS",
+            "font": "HelveticaNeue-Bold",
+            "bounds": [
+              291,
+              1077,
+              791,
+              1105
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "N1 -30% FANTOME BAS (objet dynamique)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 40,
+            "blendMode": "NORMAL",
+            "bounds": [
+              118,
+              862,
+              963,
+              1025
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "SIGNAL_ONDES",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "PASSTHROUGH",
+            "children": [
+              {
+                "name": "SIGNAL ondes r84-414 (5px)",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  124,
+                  351,
+                  956,
+                  1183
+                ],
+                "hasLayerMask": false
+              }
+            ]
+          },
+          {
+            "name": "N1 -30% (objet dynamique)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              124,
+              509,
+              957,
+              674
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "N1 -30% FANTOME HAUT (objet dynamique)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 40,
+            "blendMode": "NORMAL",
+            "bounds": [
+              118,
+              320,
+              963,
+              483
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "N2 BLACK FRIDAY & NOEL",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "BLACK FRIDAY & NOËL",
+            "font": "DrukWide-Bold",
+            "bounds": [
+              127,
+              235,
+              955,
+              283
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "02_TEXTURE",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "GRAIN ANALOGIQUE",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 34,
+            "blendMode": "LINEARLIGHT",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v005/slide02.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v005/carrousel/02.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '00_BASE_BINOME (nettete legere, positions inchangees)'",
+    "image placée (objet dynamique) 'SLIDE 2 binome (unsharp 0.6)'",
+    "groupe '01_OMBRES_PORTEES'",
+    "tache diffuse 'OMBRE silhouette 1'",
+    "tache diffuse 'OMBRE silhouette 2'",
+    "tache diffuse 'OMBRE silhouette 3'",
+    "groupe '02_SIGNATURE'",
+    "image placée (objet dynamique) 'LOGO LEG1T - original Layer 1.psd'",
+    "propriétés 'LOGO LEG1T - original Layer 1.psd'",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "slide02.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "02_SIGNATURE",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "LOGO LEG1T - original Layer 1.psd",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              481,
+              1191,
+              600,
+              1334
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "01_OMBRES_PORTEES",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "OMBRE silhouette 3",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 24,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              781,
+              1029,
+              1000,
+              1079
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "OMBRE silhouette 2",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 24,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              403,
+              1020,
+              617,
+              1070
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "OMBRE silhouette 1",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 24,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              138,
+              1029,
+              261,
+              1079
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "00_BASE_BINOME (nettete legere, positions inchangees)",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "SLIDE 2 binome (unsharp 0.6)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

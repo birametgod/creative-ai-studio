@@ -1,0 +1,252 @@
+{
+ "document": {
+  "width": 1080,
+  "height": 1350,
+  "resolution": 72,
+  "background": [8, 55, 27],
+  "name": "LEG1T_BLACKFRIDAY_NOEL_FLYER_v001-B"
+ },
+ "operations": [
+  {
+   "op": "newGroup",
+   "name": "02_TEXTURE"
+  },
+  {
+   "op": "newPixelLayer",
+   "name": "GRAIN ANALOGIQUE",
+   "into": "02_TEXTURE",
+   "fill": [128, 128, 128]
+  },
+  {
+   "op": "filter",
+   "layer": "GRAIN ANALOGIQUE",
+   "type": "noise",
+   "amount": 12
+  },
+  {
+   "op": "filter",
+   "layer": "GRAIN ANALOGIQUE",
+   "type": "gaussianBlur",
+   "amount": 0.4
+  },
+  {
+   "op": "setProps",
+   "layer": "GRAIN ANALOGIQUE",
+   "blendMode": "LINEARLIGHT",
+   "opacity": 34
+  },
+  {
+   "op": "newGroup",
+   "name": "03_TYPOGRAPHIE"
+  },
+  {
+   "op": "addText",
+   "name": "N2 BLACK FRIDAY & NOEL",
+   "into": "03_TYPOGRAPHIE",
+   "text": "BLACK FRIDAY & NOËL",
+   "font": "DrukWide-Bold",
+   "size": 49,
+   "tracking": 15,
+   "justification": "center",
+   "x": 540,
+   "y": 282,
+   "color": [245, 204, 5]
+  },
+  {
+   "op": "addText",
+   "name": "N1 -30% FANTOME HAUT",
+   "into": "03_TYPOGRAPHIE",
+   "text": "-30%",
+   "font": "DrukWide-Bold",
+   "size": 210,
+   "tracking": 0,
+   "justification": "center",
+   "x": 540,
+   "y": 480,
+   "color": [245, 204, 5]
+  },
+  {
+   "op": "halftoneMask",
+   "layer": "N1 -30% FANTOME HAUT",
+   "radius": 4,
+   "gray": 110,
+   "angle": 0,
+   "holes": false
+  },
+  {
+   "op": "toSmartObject",
+   "layer": "N1 -30% FANTOME HAUT",
+   "name": "N1 -30% FANTOME HAUT (objet dynamique)"
+  },
+  {
+   "op": "filter",
+   "layer": "N1 -30% FANTOME HAUT (objet dynamique)",
+   "type": "motionBlur",
+   "angle": 0,
+   "amount": 14
+  },
+  {
+   "op": "setProps",
+   "layer": "N1 -30% FANTOME HAUT (objet dynamique)",
+   "opacity": 40
+  },
+  {
+   "op": "addText",
+   "name": "N1 -30%",
+   "into": "03_TYPOGRAPHIE",
+   "text": "-30%",
+   "font": "DrukWide-Bold",
+   "size": 210,
+   "tracking": 0,
+   "justification": "center",
+   "x": 540,
+   "y": 670,
+   "color": [245, 204, 5]
+  },
+  {
+   "op": "toSmartObject",
+   "layer": "N1 -30%",
+   "name": "N1 -30% (objet dynamique)"
+  },
+  {
+   "op": "filter",
+   "layer": "N1 -30% (objet dynamique)",
+   "type": "ripple",
+   "amount": 20,
+   "size": "medium"
+  },
+  {
+   "op": "newGroup",
+   "name": "SIGNAL_ONDES",
+   "into": "03_TYPOGRAPHIE"
+  },
+  {
+   "op": "circles",
+   "name": "SIGNAL ondes r84-414 (5px)",
+   "into": "SIGNAL_ONDES",
+   "cx": 540,
+   "cy": 767,
+   "radii": [84, 106, 128, 150, 172, 194, 216, 238, 260, 282, 304, 326, 348, 370, 392, 414],
+   "width": 5,
+   "color": [245, 204, 5]
+  },
+  {
+   "op": "maskRect",
+   "layer": "SIGNAL_ONDES",
+   "rect": [124, 702, 956, 832]
+  },
+  {
+   "op": "addText",
+   "name": "N1 -30% FANTOME BAS",
+   "into": "03_TYPOGRAPHIE",
+   "text": "-30%",
+   "font": "DrukWide-Bold",
+   "size": 210,
+   "tracking": 0,
+   "justification": "center",
+   "x": 540,
+   "y": 1022,
+   "color": [245, 204, 5]
+  },
+  {
+   "op": "halftoneMask",
+   "layer": "N1 -30% FANTOME BAS",
+   "radius": 4,
+   "gray": 110,
+   "angle": 0,
+   "holes": false
+  },
+  {
+   "op": "toSmartObject",
+   "layer": "N1 -30% FANTOME BAS",
+   "name": "N1 -30% FANTOME BAS (objet dynamique)"
+  },
+  {
+   "op": "filter",
+   "layer": "N1 -30% FANTOME BAS (objet dynamique)",
+   "type": "motionBlur",
+   "angle": 0,
+   "amount": 14
+  },
+  {
+   "op": "setProps",
+   "layer": "N1 -30% FANTOME BAS (objet dynamique)",
+   "opacity": 40
+  },
+  {
+   "op": "addText",
+   "name": "N3 SUR TOUS NOS PRODUITS",
+   "into": "03_TYPOGRAPHIE",
+   "text": "SUR TOUS NOS PRODUITS",
+   "font": "HelveticaNeue-Bold",
+   "size": 36,
+   "tracking": 40,
+   "justification": "center",
+   "x": 540,
+   "y": 1104,
+   "color": [245, 204, 5]
+  },
+  {
+   "op": "addText",
+   "name": "N3 JUSQU'AU 31 DECEMBRE",
+   "into": "03_TYPOGRAPHIE",
+   "text": "JUSQU'AU 31 DÉCEMBRE",
+   "font": "HelveticaNeue-Bold",
+   "size": 36,
+   "tracking": 40,
+   "justification": "center",
+   "x": 540,
+   "y": 1152,
+   "color": [245, 204, 5]
+  },
+  {
+   "op": "addText",
+   "name": "N4 DM @shoplegitstoree",
+   "into": "03_TYPOGRAPHIE",
+   "text": "DM @shoplegitstoree",
+   "font": "HelveticaNeue-Bold",
+   "size": 31,
+   "tracking": 20,
+   "justification": "center",
+   "x": 540,
+   "y": 1256,
+   "color": [245, 204, 5]
+  },
+  {
+   "op": "newGroup",
+   "name": "04_LOGO"
+  },
+  {
+   "op": "newGroup",
+   "name": "LOGO_LEG1T_MONO",
+   "into": "04_LOGO"
+  },
+  {
+   "op": "placeImage",
+   "name": "LOGO LEG1T - original Layer 1.psd",
+   "into": "LOGO_LEG1T_MONO",
+   "path": "brands/leg1t/logos/Layer 1.psd",
+   "box": [428.25, -19.6, 651.75, 248.6],
+   "fit": "contain"
+  },
+  {
+   "op": "invert",
+   "name": "INVERSER LEG1T (logo blanc)",
+   "above": "LOGO LEG1T - original Layer 1.psd",
+   "clip": true
+  },
+  {
+   "op": "solidColor",
+   "name": "TEINTE JAUNE LEG1T (a valider)",
+   "above": "INVERSER LEG1T (logo blanc)",
+   "color": [245, 190, 0],
+   "blendMode": "MULTIPLY",
+   "clip": true
+  },
+  {
+   "op": "setProps",
+   "layer": "LOGO_LEG1T_MONO",
+   "blendMode": "SCREEN"
+  }
+ ]
+}

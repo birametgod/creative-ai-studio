@@ -1,0 +1,5 @@
+{"document":{"width":1080,"height":1350,"resolution":72,"background":[0,0,0],"name":"TEXTE_MERCI_STORY_v010"},
+ "operations":[
+  {"op":"addText","name":"MERCI L1","text":"MERCI À TOUS CEUX QUI ONT PORTÉ","font":"Gotham-Bold","size":30,"tracking":60,"justification":"center","x":540,"y":1010,"color":[236,230,218]},
+  {"op":"addText","name":"MERCI L2","text":"NOS PIÈCES CETTE ANNÉE","font":"Gotham-Bold","size":30,"tracking":60,"justification":"center","x":540,"y":1054,"color":[236,230,218]}
+ ]}

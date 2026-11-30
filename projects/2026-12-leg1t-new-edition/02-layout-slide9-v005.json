@@ -1,0 +1,139 @@
+{
+ "document": {
+  "width": 1080,
+  "height": 1350,
+  "resolution": 72,
+  "background": [
+   255,
+   255,
+   255
+  ],
+  "name": "NE_SLIDE9_v005"
+ },
+ "operations": [
+  {
+   "op": "newGroup",
+   "name": "00_BASE_BINOME (nettete legere, positions inchangees)"
+  },
+  {
+   "op": "placeImage",
+   "name": "SLIDE 9 binome (unsharp 0.6)",
+   "into": "00_BASE_BINOME (nettete legere, positions inchangees)",
+   "path": "assets/derived/leg1t/new-edition/slide9_net.png",
+   "box": [
+    0,
+    0,
+    1080,
+    1350
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "newGroup",
+   "name": "01_OMBRES_PORTEES"
+  },
+  {
+   "op": "softSpot",
+   "name": "OMBRE silhouette 1",
+   "into": "01_OMBRES_PORTEES",
+   "rect": [
+    426,
+    1048,
+    614,
+    1062
+   ],
+   "feather": 7,
+   "color": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 24,
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "newGroup",
+   "name": "02_COLLAB"
+  },
+  {
+   "op": "placeImage",
+   "name": "LOGO LEG1T - original Layer 1.psd",
+   "into": "02_COLLAB",
+   "path": "brands/leg1t/logos/Layer 1.psd",
+   "box": [
+    299,
+    14,
+    501,
+    257
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "setProps",
+   "layer": "LOGO LEG1T - original Layer 1.psd",
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "addText",
+   "name": "x",
+   "into": "02_COLLAB",
+   "text": "×",
+   "font": "Futura-Medium",
+   "size": 44,
+   "tracking": 0,
+   "justification": "center",
+   "x": 548,
+   "y": 157,
+   "color": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "op": "placeImage",
+   "name": "LOGO ATEMIT - original unnamed.png",
+   "into": "02_COLLAB",
+   "path": "brands/atemit/logos/unnamed.png",
+   "box": [
+    600,
+    90,
+    780,
+    195
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "solidColor",
+   "name": "TEINTE NOIRE ATEMIT (a valider)",
+   "above": "LOGO ATEMIT - original unnamed.png",
+   "color": [
+    20,
+    20,
+    20
+   ],
+   "clip": true
+  },
+  {
+   "op": "newGroup",
+   "name": "03_CONTACT"
+  },
+  {
+   "op": "addText",
+   "name": "DM",
+   "into": "03_CONTACT",
+   "text": "DM @shoplegitstoree",
+   "font": "Gotham-Bold",
+   "size": 38,
+   "tracking": 20,
+   "justification": "center",
+   "x": 540,
+   "y": 1262,
+   "color": [
+    20,
+    20,
+    20
+   ]
+  }
+ ]
+}

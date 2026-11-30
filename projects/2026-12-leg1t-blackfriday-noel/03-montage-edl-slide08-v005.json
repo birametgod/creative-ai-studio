@@ -1,0 +1,174 @@
+{
+ "slide": "slide08_toit-atelier-pirogue",
+ "grille": "100 BPM (0,6 / 0,3 s)",
+ "shots": [
+  {
+   "id": "U01",
+   "src": "exports/videos/IMG_0647.MOV",
+   "in": 0.0,
+   "dur": 0.6,
+   "crop": "2160:2700:0:900",
+   "conv": "hlg"
+  },
+  {
+   "id": "U02",
+   "src": "exports/videos/dji_mimo_20260201_130010_20260201130004_1770113764019_video.MP4",
+   "in": 1.2,
+   "dur": 0.3,
+   "crop": "864:1080:430:426",
+   "conv": "sdr"
+  },
+  {
+   "id": "U03",
+   "src": "exports/videos/IMG_0647.MOV",
+   "in": 5.5,
+   "dur": 0.6,
+   "crop": "2160:2700:0:1100",
+   "conv": "hlg"
+  },
+  {
+   "id": "U04",
+   "src": "exports/videos/IMG_0647.MOV",
+   "in": 0.6,
+   "dur": 0.3,
+   "crop": "1080:1350:0:2000",
+   "conv": "hlg"
+  },
+  {
+   "id": "U05",
+   "src": "exports/videos/dji_mimo_20260201_130010_20260201130004_1770113764019_video.MP4",
+   "in": 1.8,
+   "dur": 0.6,
+   "crop": "1728:2160:0:600",
+   "conv": "sdr"
+  },
+  {
+   "id": "U06",
+   "src": "exports/videos/IMG_0647.MOV",
+   "in": 1.0,
+   "dur": 0.3,
+   "crop": "2160:2700:0:900",
+   "conv": "hlg"
+  },
+  {
+   "id": "U07",
+   "src": "exports/videos/IMG_0647.MOV",
+   "in": 1.4,
+   "dur": 0.6,
+   "crop": "2160:2700:0:900",
+   "conv": "hlg"
+  },
+  {
+   "id": "U08",
+   "src": "exports/videos/dji_mimo_20260201_130010_20260201130004_1770113764019_video.MP4",
+   "in": 0.2,
+   "dur": 0.6,
+   "crop": "1728:2160:0:200",
+   "conv": "sdr"
+  },
+  {
+   "id": "U09",
+   "src": "exports/videos/dji_mimo_20260201_130010_20260201130004_1770113764019_video.MP4",
+   "in": 3.6,
+   "dur": 0.6,
+   "crop": "1728:2160:0:600",
+   "conv": "sdr"
+  },
+  {
+   "id": "U10",
+   "src": "exports/videos/dji_mimo_20260201_130010_20260201130004_1770113764019_video.MP4",
+   "in": 4.4,
+   "dur": 0.3,
+   "crop": "1728:2160:0:600",
+   "conv": "sdr"
+  },
+  {
+   "id": "U11",
+   "src": "exports/videos/dji_mimo_20260201_130010_20260201130004_1770113764019_video.MP4",
+   "in": 2.7,
+   "dur": 0.6,
+   "crop": "1728:2160:0:400",
+   "conv": "sdr"
+  },
+  {
+   "id": "U12",
+   "src": "exports/videos/dji_mimo_20260201_130010_20260201130004_1770113764019_video.MP4",
+   "in": 5.2,
+   "dur": 0.6,
+   "crop": "1728:2160:0:400",
+   "conv": "sdr"
+  },
+  {
+   "id": "B01",
+   "src": "exports/videos/VIDEO-2026-03-30-23-15-35.mp4",
+   "in": 1.0,
+   "dur": 0.6,
+   "crop": "480:600:0:180",
+   "conv": "sdr",
+   "note": "large ouverture pirogue, ciel, falaise"
+  },
+  {
+   "id": "B02",
+   "src": "exports/videos/VIDEO-2026-03-30-23-15-35.mp4",
+   "in": 9.8,
+   "dur": 0.6,
+   "crop": "480:600:0:60",
+   "conv": "sdr",
+   "note": "moyen t-shirt halo + colliers"
+  },
+  {
+   "id": "B03",
+   "src": "exports/videos/VIDEO-2026-03-30-23-15-35.mp4",
+   "in": 12.8,
+   "dur": 0.6,
+   "crop": "480:600:0:80",
+   "conv": "sdr",
+   "note": "manches longues imprimées, bras tendu"
+  },
+  {
+   "id": "B04",
+   "src": "exports/videos/VIDEO-2026-03-30-23-15-35.mp4",
+   "in": 13.6,
+   "dur": 0.3,
+   "crop": "360:450:100:300",
+   "conv": "sdr",
+   "note": "macro imprimé manche"
+  },
+  {
+   "id": "B05",
+   "src": "exports/videos/VIDEO-2026-03-30-23-15-35.mp4",
+   "in": 22.8,
+   "dur": 0.6,
+   "crop": "480:600:0:100",
+   "conv": "sdr",
+   "note": "dos, symbole Adinkra + bas peint (vu sur planche à 23,0 s)"
+  },
+  {
+   "id": "B06",
+   "src": "exports/videos/VIDEO-2026-03-30-23-15-35.mp4",
+   "in": 25.8,
+   "dur": 0.3,
+   "crop": "480:600:0:150",
+   "conv": "sdr",
+   "note": "dos du second, imprimé"
+  },
+  {
+   "id": "B07",
+   "src": "exports/videos/VIDEO-2026-03-30-23-15-35.mp4",
+   "in": 29.0,
+   "dur": 0.6,
+   "crop": "480:600:0:200",
+   "conv": "sdr",
+   "note": "large, danse"
+  },
+  {
+   "id": "B08",
+   "src": "exports/videos/VIDEO-2026-03-30-23-15-35.mp4",
+   "in": 31.4,
+   "dur": 3.6,
+   "crop": "480:600:0:200",
+   "conv": "sdr",
+   "note": "FINALE : fin de la vidéo en plan continu"
+  }
+ ]
+}

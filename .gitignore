@@ -1,0 +1,23 @@
+# Médias lourds et originaux : partagés via Google Drive, jamais via Git
+/assets/**
+!/assets/**/
+!/assets/**/.gitkeep
+/exports/**
+!/exports/**/
+!/exports/**/.gitkeep
+
+# Réglages et secrets personnels
+.claude/settings.local.json
+.env
+.env.*
+*.token
+.studio-bridge/
+
+# Système et éditeurs
+.DS_Store
+._*
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.pyc

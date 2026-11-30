@@ -1,0 +1,719 @@
+{
+ "document": {
+  "width": 1080,
+  "height": 1350,
+  "resolution": 72,
+  "background": [
+   8,
+   55,
+   27
+  ],
+  "name": "POPUP_CREATEURS_v005"
+ },
+ "operations": [
+  {
+   "op": "newGroup",
+   "name": "01_FOND"
+  },
+  {
+   "op": "softSpot",
+   "name": "HALO CENTRE",
+   "into": "01_FOND",
+   "rect": [
+    140,
+    250,
+    940,
+    1100
+   ],
+   "feather": 250,
+   "color": [
+    30,
+    66,
+    22
+   ],
+   "opacity": 70
+  },
+  {
+   "op": "newPixelLayer",
+   "name": "TEXTURE TRAME H",
+   "into": "01_FOND",
+   "fill": [
+    128,
+    128,
+    128
+   ]
+  },
+  {
+   "op": "filter",
+   "layer": "TEXTURE TRAME H",
+   "type": "noise",
+   "amount": 30
+  },
+  {
+   "op": "filter",
+   "layer": "TEXTURE TRAME H",
+   "type": "motionBlur",
+   "angle": 0,
+   "amount": 6
+  },
+  {
+   "op": "setProps",
+   "layer": "TEXTURE TRAME H",
+   "blendMode": "OVERLAY",
+   "opacity": 45
+  },
+  {
+   "op": "newPixelLayer",
+   "name": "TEXTURE TRAME V",
+   "into": "01_FOND",
+   "fill": [
+    128,
+    128,
+    128
+   ]
+  },
+  {
+   "op": "filter",
+   "layer": "TEXTURE TRAME V",
+   "type": "noise",
+   "amount": 30
+  },
+  {
+   "op": "filter",
+   "layer": "TEXTURE TRAME V",
+   "type": "motionBlur",
+   "angle": 90,
+   "amount": 6
+  },
+  {
+   "op": "setProps",
+   "layer": "TEXTURE TRAME V",
+   "blendMode": "OVERLAY",
+   "opacity": 45
+  },
+  {
+   "op": "newPixelLayer",
+   "name": "TEXTURE MARBRURE",
+   "into": "01_FOND",
+   "fill": [
+    128,
+    128,
+    128
+   ]
+  },
+  {
+   "op": "filter",
+   "layer": "TEXTURE MARBRURE",
+   "type": "noise",
+   "amount": 40
+  },
+  {
+   "op": "filter",
+   "layer": "TEXTURE MARBRURE",
+   "type": "gaussianBlur",
+   "amount": 2.5
+  },
+  {
+   "op": "setProps",
+   "layer": "TEXTURE MARBRURE",
+   "blendMode": "SOFTLIGHT",
+   "opacity": 25
+  },
+  {
+   "op": "newGroup",
+   "name": "02_PARTENAIRES"
+  },
+  {
+   "op": "newGroup",
+   "name": "LOGO_FOR_2_KULTUR",
+   "into": "02_PARTENAIRES"
+  },
+  {
+   "op": "placeImage",
+   "name": "LOGO FOR 2 KULTUR - extrait v0 (provisoire)",
+   "into": "LOGO_FOR_2_KULTUR",
+   "path": "assets/derived/for2kultur/for2kultur_extrait-v0_255x215.png",
+   "box": [
+    88,
+    48.9,
+    310,
+    236.1
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "addText",
+   "name": "PARTENAIRE SEP 1 x",
+   "into": "02_PARTENAIRES",
+   "text": "×",
+   "font": "Futura-Medium",
+   "size": 56,
+   "tracking": 0,
+   "justification": "left",
+   "x": 358.2,
+   "y": 164.5,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "newGroup",
+   "name": "LOGO_ATEMIT",
+   "into": "02_PARTENAIRES"
+  },
+  {
+   "op": "placeImage",
+   "name": "LOGO ATEMIT - original unnamed.png",
+   "into": "LOGO_ATEMIT",
+   "path": "brands/atemit/logos/unnamed.png",
+   "box": [
+    441,
+    75.35,
+    644,
+    209.65
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "solidColor",
+   "name": "TEINTE JAUNE ATEMIT (a valider)",
+   "above": "LOGO ATEMIT - original unnamed.png",
+   "color": [
+    245,
+    204,
+    5
+   ],
+   "clip": true
+  },
+  {
+   "op": "addText",
+   "name": "PARTENAIRE SEP 2 x",
+   "into": "02_PARTENAIRES",
+   "text": "×",
+   "font": "Futura-Medium",
+   "size": 56,
+   "tracking": 0,
+   "justification": "left",
+   "x": 692.2,
+   "y": 164.5,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "newGroup",
+   "name": "LOGO_LEG1T_MONO",
+   "into": "02_PARTENAIRES"
+  },
+  {
+   "op": "placeImage",
+   "name": "LOGO LEG1T - original Layer 1.psd",
+   "into": "LOGO_LEG1T_MONO",
+   "path": "brands/leg1t/logos/Layer 1.psd",
+   "box": [
+    753.8,
+    -17.5,
+    1009.7,
+    289.6
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "invert",
+   "name": "INVERSER LEG1T (logo blanc)",
+   "above": "LOGO LEG1T - original Layer 1.psd",
+   "clip": true
+  },
+  {
+   "op": "solidColor",
+   "name": "TEINTE JAUNE LEG1T (a valider)",
+   "above": "INVERSER LEG1T (logo blanc)",
+   "color": [
+    245,
+    190,
+    0
+   ],
+   "blendMode": "MULTIPLY",
+   "clip": true
+  },
+  {
+   "op": "setProps",
+   "layer": "LOGO_LEG1T_MONO",
+   "blendMode": "SCREEN"
+  },
+  {
+   "op": "newGroup",
+   "name": "03_TITRE_TRAME"
+  },
+  {
+   "op": "addText",
+   "name": "TITRE L1 POP-UP",
+   "into": "03_TITRE_TRAME",
+   "text": "POP-UP",
+   "font": "Futura-Bold",
+   "size": 139,
+   "tracking": 0,
+   "justification": "center",
+   "x": 536.25,
+   "y": 352,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "TITRE L2 CREATEURS",
+   "into": "03_TITRE_TRAME",
+   "text": "CRÉATEURS",
+   "font": "Futura-Bold",
+   "size": 139,
+   "tracking": 0,
+   "justification": "center",
+   "x": 540,
+   "y": 504,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "halftoneMask",
+   "layer": "03_TITRE_TRAME",
+   "radius": 5,
+   "gray": 185,
+   "angle": 0,
+   "holes": true
+  },
+  {
+   "op": "toSmartObject",
+   "layer": "03_TITRE_TRAME",
+   "name": "TITRE (objet dynamique)"
+  },
+  {
+   "op": "filter",
+   "layer": "TITRE (objet dynamique)",
+   "type": "ripple",
+   "amount": 40,
+   "size": "medium"
+  },
+  {
+   "op": "newGroup",
+   "name": "04_ONDES"
+  },
+  {
+   "op": "circles",
+   "name": "ONDES r40 (4px)",
+   "into": "04_ONDES",
+   "cx": 540,
+   "cy": 618,
+   "radii": [
+    40
+   ],
+   "width": 4,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "circles",
+   "name": "ONDES r67-93 (6px)",
+   "into": "04_ONDES",
+   "cx": 540,
+   "cy": 618,
+   "radii": [
+    67,
+    93
+   ],
+   "width": 6,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "circles",
+   "name": "ONDES r120-174 (8px)",
+   "into": "04_ONDES",
+   "cx": 540,
+   "cy": 618,
+   "radii": [
+    120,
+    147,
+    174
+   ],
+   "width": 8,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "circles",
+   "name": "ONDES r200-307 (10px)",
+   "into": "04_ONDES",
+   "cx": 540,
+   "cy": 618,
+   "radii": [
+    200,
+    227,
+    254,
+    280,
+    307
+   ],
+   "width": 10,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "circles",
+   "name": "ONDES r334-387 (11px)",
+   "into": "04_ONDES",
+   "cx": 540,
+   "cy": 618,
+   "radii": [
+    334,
+    360,
+    387
+   ],
+   "width": 11,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "maskRect",
+   "layer": "04_ONDES",
+   "rect": [
+    100,
+    540,
+    980,
+    696
+   ]
+  },
+  {
+   "op": "newGroup",
+   "name": "05_OFFRES"
+  },
+  {
+   "op": "addText",
+   "name": "OFFRE -30%",
+   "into": "05_OFFRES",
+   "text": "-30%",
+   "font": "Futura-CondensedExtraBold",
+   "size": 210,
+   "tracking": 0,
+   "justification": "center",
+   "x": 346.2,
+   "y": 937,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "toSmartObject",
+   "layer": "OFFRE -30%",
+   "name": "OFFRE -30% (objet dynamique)"
+  },
+  {
+   "op": "filter",
+   "layer": "OFFRE -30% (objet dynamique)",
+   "type": "ripple",
+   "amount": 25,
+   "size": "medium"
+  },
+  {
+   "op": "addText",
+   "name": "OFFRE SUR TOUTE LA SELECTION",
+   "into": "05_OFFRES",
+   "text": "SUR TOUTE LA SÉLECTION",
+   "font": "Gotham-Bold",
+   "size": 28,
+   "tracking": 80,
+   "justification": "center",
+   "x": 344.8,
+   "y": 985,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "newGroup",
+   "name": "PACK_ETIQUETTE",
+   "into": "05_OFFRES"
+  },
+  {
+   "op": "rect",
+   "name": "PACK aplat",
+   "into": "PACK_ETIQUETTE",
+   "rect": [
+    669,
+    732,
+    823,
+    770
+   ],
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "PACK texte",
+   "into": "PACK_ETIQUETTE",
+   "text": "PACK",
+   "font": "Gotham-BoldItalic",
+   "size": 32,
+   "tracking": 0,
+   "justification": "center",
+   "x": 744.25,
+   "y": 762,
+   "color": [
+    8,
+    55,
+    27
+   ]
+  },
+  {
+   "op": "newGroup",
+   "name": "PACK_LISTE",
+   "into": "05_OFFRES"
+  },
+  {
+   "op": "addText",
+   "name": "PACK liste L1 CEINTURE",
+   "into": "PACK_LISTE",
+   "text": "CEINTURE",
+   "font": "Gotham-Bold",
+   "size": 40,
+   "tracking": 120,
+   "justification": "left",
+   "x": 680.9,
+   "y": 810,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "PACK liste L2 + BOXER",
+   "into": "PACK_LISTE",
+   "text": "+ BOXER",
+   "font": "Gotham-Bold",
+   "size": 40,
+   "tracking": 120,
+   "justification": "left",
+   "x": 680.3,
+   "y": 850,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "PACK liste L3 + MARCEL",
+   "into": "PACK_LISTE",
+   "text": "+ MARCEL",
+   "font": "Gotham-Bold",
+   "size": 40,
+   "tracking": 120,
+   "justification": "left",
+   "x": 680.3,
+   "y": 890,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "newGroup",
+   "name": "PRIX_BLOC",
+   "into": "05_OFFRES"
+  },
+  {
+   "op": "rect",
+   "name": "PRIX aplat",
+   "into": "PRIX_BLOC",
+   "rect": [
+    648,
+    908,
+    972,
+    996
+   ],
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "PRIX = 100 EUR",
+   "into": "PRIX_BLOC",
+   "text": "= 100 €",
+   "font": "Futura-Bold",
+   "size": 64,
+   "tracking": 0,
+   "justification": "center",
+   "x": 812.6,
+   "y": 976,
+   "color": [
+    8,
+    55,
+    27
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "LE JOUR-J",
+   "into": "05_OFFRES",
+   "text": "LE JOUR-J",
+   "font": "Gotham-Bold",
+   "size": 28,
+   "tracking": 80,
+   "justification": "center",
+   "x": 811,
+   "y": 1030,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "newGroup",
+   "name": "06_DATE"
+  },
+  {
+   "op": "addText",
+   "name": "DATE L1 SAMEDI",
+   "into": "06_DATE",
+   "text": "SAMEDI",
+   "font": "Gotham-Bold",
+   "size": 47,
+   "tracking": 110,
+   "justification": "left",
+   "x": 114.3,
+   "y": 1119,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "DATE L2 05 DECEMBRE",
+   "into": "06_DATE",
+   "text": "05 DÉCEMBRE",
+   "font": "Gotham-Bold",
+   "size": 47,
+   "tracking": 110,
+   "justification": "left",
+   "x": 113.5,
+   "y": 1172,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "HORAIRE",
+   "into": "06_DATE",
+   "text": "11H – 18H",
+   "font": "Gotham-Bold",
+   "size": 62,
+   "tracking": 60,
+   "justification": "left",
+   "x": 619.5,
+   "y": 1151,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "newGroup",
+   "name": "07_LIEU"
+  },
+  {
+   "op": "addText",
+   "name": "LIEU TITI PALACIO",
+   "into": "07_LIEU",
+   "text": "TITI PALACIO",
+   "font": "Gotham-Bold",
+   "size": 44,
+   "tracking": 60,
+   "justification": "left",
+   "x": 114.5,
+   "y": 1261,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "ADRESSE L1",
+   "into": "07_LIEU",
+   "text": "17 BOULEVARD MORLAND",
+   "font": "Gotham-Bold",
+   "size": 28,
+   "tracking": 0,
+   "justification": "left",
+   "x": 620.3,
+   "y": 1238,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "ADRESSE L2",
+   "into": "07_LIEU",
+   "text": "75004 PARIS",
+   "font": "Gotham-Bold",
+   "size": 28,
+   "tracking": 0,
+   "justification": "left",
+   "x": 619.1,
+   "y": 1273,
+   "color": [
+    245,
+    204,
+    5
+   ]
+  }
+ ]
+}

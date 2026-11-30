@@ -1,0 +1,9 @@
+{"document":{"width":1080,"height":1350,"resolution":72,"background":[0,0,0],"name":"OVERLAY_SLIDES_VIDEO_v001_B"},
+ "operations":[
+  {"op":"newGroup","name":"LOGO_LEG1T_MONO"},
+  {"op":"placeImage","name":"LOGO LEG1T - original Layer 1.psd","into":"LOGO_LEG1T_MONO","path":"brands/leg1t/logos/Layer 1.psd","box":[206.5,169,873.5,969],"fit":"contain"},
+  {"op":"invert","name":"INVERSER LEG1T (logo blanc)","above":"LOGO LEG1T - original Layer 1.psd","clip":true},
+  {"op":"solidColor","name":"TEINTE LOGO","above":"INVERSER LEG1T (logo blanc)","color":[245,204,5],"blendMode":"MULTIPLY","clip":true},
+  {"op":"setProps","layer":"LOGO_LEG1T_MONO","blendMode":"SCREEN"},
+  {"op":"addText","name":"SIGNATURE (a valider)","text":"-30% · JUSQU'AU 31 DÉCEMBRE","font":"Gotham-Bold","size":30,"tracking":140,"justification":"center","x":540,"y":792,"color":[245,204,5]}
+ ]}

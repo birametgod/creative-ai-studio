@@ -1,0 +1,2 @@
+# ATéMiT — base artistique à valider
+Identité, patrimoine, élégance contemporaine. ATéMiT HOME : Wear your power everyday / L’identité au quotidien. White Edition et Black Edition : conserver les motifs exacts, la coupe et la couleur des vêtements. Univers miniatures inspirés notamment des rizières et ambiances de Casamance; figurines et décors crédibles, échelle et ombres cohérentes. Esthétique éditoriale, matières naturelles, typographie moderne et sobre. Ne pas imposer les miniatures à toutes les campagnes. Logos, polices et références originaux à ajouter.

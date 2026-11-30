@@ -1,0 +1,53 @@
+{
+ "document": {
+  "width": 1080,
+  "height": 1350,
+  "resolution": 72,
+  "background": [
+   255,
+   255,
+   255
+  ],
+  "name": "NE_09_COLLAB_v001"
+ },
+ "operations": [
+  {
+   "op": "newGroup",
+   "name": "01_LOOKBOOK"
+  },
+  {
+   "op": "placeImage",
+   "name": "SLIDE 9 lookbook binome (non modifiee)",
+   "into": "01_LOOKBOOK",
+   "path": "assets/leg1t/new-edition/lookbook-binome/slide9.png",
+   "box": [
+    0,
+    0,
+    1080,
+    1350
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "newGroup",
+   "name": "02_CREDIT"
+  },
+  {
+   "op": "addText",
+   "name": "CREDIT COLLAB (a valider)",
+   "into": "02_CREDIT",
+   "text": "LEG1T × ATéMiT",
+   "font": "Gotham-Bold",
+   "size": 26,
+   "tracking": 200,
+   "justification": "center",
+   "x": 540,
+   "y": 96,
+   "color": [
+    20,
+    20,
+    20
+   ]
+  }
+ ]
+}

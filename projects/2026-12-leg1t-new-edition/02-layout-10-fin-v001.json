@@ -1,0 +1,71 @@
+{
+ "document": {
+  "width": 1080,
+  "height": 1350,
+  "resolution": 72,
+  "background": [
+   255,
+   255,
+   255
+  ],
+  "name": "NE_10_FIN_v001"
+ },
+ "operations": [
+  {
+   "op": "newGroup",
+   "name": "01_FIN"
+  },
+  {
+   "op": "placeImage",
+   "name": "LOGO LEG1T - original Layer 1.psd",
+   "path": "brands/leg1t/logos/Layer 1.psd",
+   "box": [
+    290,
+    250,
+    790,
+    850
+   ],
+   "fit": "contain",
+   "into": "01_FIN"
+  },
+  {
+   "op": "setProps",
+   "layer": "LOGO LEG1T - original Layer 1.psd",
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "addText",
+   "name": "NEW EDITION",
+   "into": "01_FIN",
+   "text": "NEW EDITION",
+   "font": "DrukWide-Bold",
+   "size": 56,
+   "tracking": 0,
+   "justification": "center",
+   "x": 540,
+   "y": 930,
+   "color": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "DM",
+   "into": "01_FIN",
+   "text": "DM @shoplegitstoree",
+   "font": "Gotham-Bold",
+   "size": 34,
+   "tracking": 20,
+   "justification": "center",
+   "x": 540,
+   "y": 1020,
+   "color": [
+    20,
+    20,
+    20
+   ]
+  }
+ ]
+}

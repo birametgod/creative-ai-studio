@@ -1,0 +1,63 @@
+{
+  "document": { "width": 1080, "height": 1350, "resolution": 72, "background": [8, 55, 27], "name": "POPUP_CREATEURS_v004" },
+  "operations": [
+    { "op": "newGroup", "name": "01_FOND" },
+    { "op": "softSpot", "name": "HALO CENTRE", "into": "01_FOND", "rect": [140, 250, 940, 1100], "feather": 250, "color": [30, 66, 22], "opacity": 70 },
+    { "op": "newPixelLayer", "name": "TEXTURE TRAME H", "into": "01_FOND", "fill": [128, 128, 128] },
+    { "op": "filter", "layer": "TEXTURE TRAME H", "type": "noise", "amount": 30 },
+    { "op": "filter", "layer": "TEXTURE TRAME H", "type": "motionBlur", "angle": 0, "amount": 6 },
+    { "op": "setProps", "layer": "TEXTURE TRAME H", "blendMode": "OVERLAY", "opacity": 35 },
+    { "op": "newPixelLayer", "name": "TEXTURE TRAME V", "into": "01_FOND", "fill": [128, 128, 128] },
+    { "op": "filter", "layer": "TEXTURE TRAME V", "type": "noise", "amount": 30 },
+    { "op": "filter", "layer": "TEXTURE TRAME V", "type": "motionBlur", "angle": 90, "amount": 6 },
+    { "op": "setProps", "layer": "TEXTURE TRAME V", "blendMode": "OVERLAY", "opacity": 35 },
+
+    { "op": "newGroup", "name": "02_PARTENAIRES" },
+    { "op": "newGroup", "name": "PLACEHOLDER_FOR_2_KULTUR", "into": "02_PARTENAIRES" },
+    { "op": "rect", "name": "PLACEHOLDER aplat (globe v0)", "into": "PLACEHOLDER_FOR_2_KULTUR", "rect": [88, 64, 324, 192], "color": [245, 204, 5], "opacity": 14 },
+    { "op": "addText", "name": "[LOGO FOR 2 KULTUR À FOURNIR]", "into": "PLACEHOLDER_FOR_2_KULTUR", "text": "[LOGO FOR 2 KULTUR À FOURNIR]", "font": "HelveticaNeue-CondensedBold", "size": 22, "leading": 24, "tracking": 0, "justification": "center", "box": [98, 72, 314, 122], "color": [245, 204, 5] },
+    { "op": "addText", "name": "PARTENAIRE 1 FOR 2 KULTUR", "into": "02_PARTENAIRES", "text": "FOR 2 KULTUR®", "font": "Gotham-Bold", "size": 26, "tracking": 0, "justification": "center", "x": 205.3, "y": 164, "color": [245, 204, 5] },
+    { "op": "addText", "name": "PARTENAIRE SEP 1 x", "into": "02_PARTENAIRES", "text": "×", "font": "Futura-Medium", "size": 56, "tracking": 0, "justification": "left", "x": 368.0, "y": 168.4, "color": [245, 204, 5] },
+    { "op": "addText", "name": "PARTENAIRE 2 ATEMIT", "into": "02_PARTENAIRES", "text": "ATéMiT®", "font": "Gotham-Bold", "size": 50, "tracking": 0, "justification": "left", "x": 445.4, "y": 164, "color": [245, 204, 5] },
+    { "op": "addText", "name": "PARTENAIRE SEP 2 x", "into": "02_PARTENAIRES", "text": "×", "font": "Futura-Medium", "size": 56, "tracking": 0, "justification": "left", "x": 721.7, "y": 168.4, "color": [245, 204, 5] },
+    { "op": "addText", "name": "PARTENAIRE 3 LEG1T", "into": "02_PARTENAIRES", "text": "LEG1T®", "font": "Gotham-Bold", "size": 50, "tracking": 0, "justification": "left", "x": 796.1, "y": 164, "color": [245, 204, 5] },
+
+    { "op": "newGroup", "name": "03_TITRE_TRAME" },
+    { "op": "addText", "name": "TITRE L1 POP-UP", "into": "03_TITRE_TRAME", "text": "POP-UP", "font": "Futura-Bold", "size": 139, "tracking": 0, "justification": "center", "x": 536.25, "y": 344, "color": [245, 204, 5] },
+    { "op": "addText", "name": "TITRE L2 CREATEURS", "into": "03_TITRE_TRAME", "text": "CRÉATEURS", "font": "Futura-Bold", "size": 139, "tracking": 0, "justification": "center", "x": 540, "y": 501, "color": [245, 204, 5] },
+    { "op": "halftoneMask", "layer": "03_TITRE_TRAME", "radius": 10, "gray": 180, "holes": true },
+
+    { "op": "newGroup", "name": "04_ONDES" },
+    { "op": "circles", "name": "ONDES r40 (4px)", "into": "04_ONDES", "cx": 540, "cy": 615, "radii": [40], "width": 4, "color": [245, 204, 5] },
+    { "op": "circles", "name": "ONDES r67-93 (6px)", "into": "04_ONDES", "cx": 540, "cy": 615, "radii": [67, 93], "width": 6, "color": [245, 204, 5] },
+    { "op": "circles", "name": "ONDES r120-174 (8px)", "into": "04_ONDES", "cx": 540, "cy": 615, "radii": [120, 147, 174], "width": 8, "color": [245, 204, 5] },
+    { "op": "circles", "name": "ONDES r200-307 (10px)", "into": "04_ONDES", "cx": 540, "cy": 615, "radii": [200, 227, 254, 280, 307], "width": 10, "color": [245, 204, 5] },
+    { "op": "circles", "name": "ONDES r334-387 (11px)", "into": "04_ONDES", "cx": 540, "cy": 615, "radii": [334, 360, 387], "width": 11, "color": [245, 204, 5] },
+    { "op": "maskRect", "layer": "04_ONDES", "rect": [100, 537, 980, 693] },
+
+    { "op": "newGroup", "name": "05_OFFRES" },
+    { "op": "addText", "name": "OFFRE -30%", "into": "05_OFFRES", "text": "-30%", "font": "Futura-CondensedExtraBold", "size": 210, "tracking": 0, "justification": "center", "x": 346.2, "y": 934, "color": [245, 204, 5] },
+    { "op": "addText", "name": "OFFRE SUR TOUTE LA SELECTION", "into": "05_OFFRES", "text": "SUR TOUTE LA SÉLECTION", "font": "Gotham-Bold", "size": 28, "tracking": 80, "justification": "center", "x": 344.8, "y": 982, "color": [245, 204, 5] },
+    { "op": "newGroup", "name": "PACK_ETIQUETTE", "into": "05_OFFRES" },
+    { "op": "rect", "name": "PACK aplat", "into": "PACK_ETIQUETTE", "rect": [669, 729, 823, 767], "color": [245, 204, 5] },
+    { "op": "addText", "name": "PACK texte", "into": "PACK_ETIQUETTE", "text": "PACK", "font": "Gotham-BoldItalic", "size": 32, "tracking": 0, "justification": "center", "x": 744.25, "y": 759, "color": [8, 55, 27] },
+    { "op": "newGroup", "name": "PACK_LISTE", "into": "05_OFFRES" },
+    { "op": "addText", "name": "PACK liste L1 CEINTURE", "into": "PACK_LISTE", "text": "CEINTURE", "font": "Gotham-Bold", "size": 40, "tracking": 120, "justification": "left", "x": 680.9, "y": 807, "color": [245, 204, 5] },
+    { "op": "addText", "name": "PACK liste L2 + BOXER", "into": "PACK_LISTE", "text": "+ BOXER", "font": "Gotham-Bold", "size": 40, "tracking": 120, "justification": "left", "x": 680.3, "y": 847, "color": [245, 204, 5] },
+    { "op": "addText", "name": "PACK liste L3 + MARCEL", "into": "PACK_LISTE", "text": "+ MARCEL", "font": "Gotham-Bold", "size": 40, "tracking": 120, "justification": "left", "x": 680.3, "y": 887, "color": [245, 204, 5] },
+    { "op": "newGroup", "name": "PRIX_BLOC", "into": "05_OFFRES" },
+    { "op": "rect", "name": "PRIX aplat", "into": "PRIX_BLOC", "rect": [648, 905, 972, 993], "color": [245, 204, 5] },
+    { "op": "addText", "name": "PRIX = 100 EUR", "into": "PRIX_BLOC", "text": "= 100 €", "font": "Futura-Bold", "size": 64, "tracking": 0, "justification": "center", "x": 812.6, "y": 973, "color": [8, 55, 27] },
+    { "op": "addText", "name": "LE JOUR-J", "into": "05_OFFRES", "text": "LE JOUR-J", "font": "Gotham-Bold", "size": 28, "tracking": 80, "justification": "center", "x": 811, "y": 1027, "color": [245, 204, 5] },
+
+    { "op": "newGroup", "name": "06_DATE" },
+    { "op": "addText", "name": "DATE L1 SAMEDI", "into": "06_DATE", "text": "SAMEDI", "font": "Gotham-Bold", "size": 47, "tracking": 110, "justification": "left", "x": 114.3, "y": 1116, "color": [245, 204, 5] },
+    { "op": "addText", "name": "DATE L2 05 DECEMBRE", "into": "06_DATE", "text": "05 DÉCEMBRE", "font": "Gotham-Bold", "size": 47, "tracking": 110, "justification": "left", "x": 113.5, "y": 1169, "color": [245, 204, 5] },
+    { "op": "addText", "name": "HORAIRE", "into": "06_DATE", "text": "11H – 18H", "font": "Gotham-Bold", "size": 62, "tracking": 60, "justification": "left", "x": 619.5, "y": 1148, "color": [245, 204, 5] },
+
+    { "op": "newGroup", "name": "07_LIEU" },
+    { "op": "addText", "name": "LIEU TITI PALACIO", "into": "07_LIEU", "text": "TITI PALACIO", "font": "Gotham-Bold", "size": 44, "tracking": 60, "justification": "left", "x": 114.5, "y": 1258, "color": [245, 204, 5] },
+    { "op": "addText", "name": "ADRESSE L1", "into": "07_LIEU", "text": "17 BOULEVARD MORLAND", "font": "Gotham-Bold", "size": 28, "tracking": 0, "justification": "left", "x": 620.3, "y": 1235, "color": [245, 204, 5] },
+    { "op": "addText", "name": "ADRESSE L2", "into": "07_LIEU", "text": "75004 PARIS", "font": "Gotham-Bold", "size": 28, "tracking": 0, "justification": "left", "x": 619.1, "y": 1270, "color": [245, 204, 5] }
+  ]
+}

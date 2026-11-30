@@ -1,0 +1,664 @@
+{
+  "document": {
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "background": [
+      8,
+      55,
+      27
+    ],
+    "name": "POPUP_CREATEURS_v007"
+  },
+  "operations": [
+    {
+      "op": "newGroup",
+      "name": "01_FOND"
+    },
+    {
+      "op": "softSpot",
+      "name": "HALO CENTRE",
+      "into": "01_FOND",
+      "rect": [
+        140,
+        250,
+        940,
+        1100
+      ],
+      "feather": 250,
+      "color": [
+        30,
+        66,
+        22
+      ],
+      "opacity": 70
+    },
+    {
+      "op": "newPixelLayer",
+      "name": "TEXTURE TRAME H",
+      "into": "01_FOND",
+      "fill": [
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "op": "filter",
+      "layer": "TEXTURE TRAME H",
+      "type": "noise",
+      "amount": 30
+    },
+    {
+      "op": "filter",
+      "layer": "TEXTURE TRAME H",
+      "type": "motionBlur",
+      "angle": 0,
+      "amount": 6
+    },
+    {
+      "op": "setProps",
+      "layer": "TEXTURE TRAME H",
+      "blendMode": "OVERLAY",
+      "opacity": 45
+    },
+    {
+      "op": "newPixelLayer",
+      "name": "TEXTURE TRAME V",
+      "into": "01_FOND",
+      "fill": [
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "op": "filter",
+      "layer": "TEXTURE TRAME V",
+      "type": "noise",
+      "amount": 30
+    },
+    {
+      "op": "filter",
+      "layer": "TEXTURE TRAME V",
+      "type": "motionBlur",
+      "angle": 90,
+      "amount": 6
+    },
+    {
+      "op": "setProps",
+      "layer": "TEXTURE TRAME V",
+      "blendMode": "OVERLAY",
+      "opacity": 45
+    },
+    {
+      "op": "newPixelLayer",
+      "name": "TEXTURE MARBRURE",
+      "into": "01_FOND",
+      "fill": [
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "op": "filter",
+      "layer": "TEXTURE MARBRURE",
+      "type": "noise",
+      "amount": 40
+    },
+    {
+      "op": "filter",
+      "layer": "TEXTURE MARBRURE",
+      "type": "gaussianBlur",
+      "amount": 2.5
+    },
+    {
+      "op": "setProps",
+      "layer": "TEXTURE MARBRURE",
+      "blendMode": "SOFTLIGHT",
+      "opacity": 25
+    },
+    {
+      "op": "newGroup",
+      "name": "02_ORGANISATEUR"
+    },
+    {
+      "op": "newGroup",
+      "name": "LOGO_FOR_2_KULTUR",
+      "into": "02_ORGANISATEUR"
+    },
+    {
+      "op": "placeImage",
+      "name": "LOGO FOR 2 KULTUR - extrait v0 (provisoire)",
+      "into": "LOGO_FOR_2_KULTUR",
+      "path": "assets/derived/for2kultur/for2kultur_extrait-v0_255x215.png",
+      "box": [
+        455,
+        22,
+        625,
+        165
+      ],
+      "fit": "contain"
+    },
+    {
+      "op": "addText",
+      "name": "PRESENTE (formule a valider)",
+      "into": "02_ORGANISATEUR",
+      "text": "PRÉSENTE",
+      "font": "Gotham-Bold",
+      "size": 22,
+      "tracking": 400,
+      "justification": "center",
+      "x": 544,
+      "y": 204,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "newGroup",
+      "name": "03_TITRE_TRAME"
+    },
+    {
+      "op": "addText",
+      "name": "TITRE L1 POP-UP",
+      "into": "03_TITRE_TRAME",
+      "text": "POP-UP",
+      "font": "Futura-Bold",
+      "size": 139,
+      "tracking": 0,
+      "justification": "center",
+      "x": 536.25,
+      "y": 352,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "addText",
+      "name": "TITRE L2 CREATEURS",
+      "into": "03_TITRE_TRAME",
+      "text": "CRÉATEURS",
+      "font": "Futura-Bold",
+      "size": 139,
+      "tracking": 0,
+      "justification": "center",
+      "x": 540,
+      "y": 504,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "halftoneMask",
+      "layer": "03_TITRE_TRAME",
+      "radius": 8,
+      "gray": 215,
+      "angle": 0,
+      "holes": true
+    },
+    {
+      "op": "toSmartObject",
+      "layer": "03_TITRE_TRAME",
+      "name": "TITRE (objet dynamique)"
+    },
+    {
+      "op": "filter",
+      "layer": "TITRE (objet dynamique)",
+      "type": "ripple",
+      "amount": 40,
+      "size": "medium"
+    },
+    {
+      "op": "newGroup",
+      "name": "04_ONDES"
+    },
+    {
+      "op": "circles",
+      "name": "ONDES r40 (4px)",
+      "into": "04_ONDES",
+      "cx": 540,
+      "cy": 618,
+      "radii": [
+        40
+      ],
+      "width": 4,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "circles",
+      "name": "ONDES r67-93 (6px)",
+      "into": "04_ONDES",
+      "cx": 540,
+      "cy": 618,
+      "radii": [
+        67,
+        93
+      ],
+      "width": 6,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "circles",
+      "name": "ONDES r120-174 (8px)",
+      "into": "04_ONDES",
+      "cx": 540,
+      "cy": 618,
+      "radii": [
+        120,
+        147,
+        174
+      ],
+      "width": 8,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "circles",
+      "name": "ONDES r200-307 (10px)",
+      "into": "04_ONDES",
+      "cx": 540,
+      "cy": 618,
+      "radii": [
+        200,
+        227,
+        254,
+        280,
+        307
+      ],
+      "width": 10,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "circles",
+      "name": "ONDES r334-387 (11px)",
+      "into": "04_ONDES",
+      "cx": 540,
+      "cy": 618,
+      "radii": [
+        334,
+        360,
+        387
+      ],
+      "width": 11,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "maskRect",
+      "layer": "04_ONDES",
+      "rect": [
+        100,
+        540,
+        980,
+        676
+      ]
+    },
+    {
+      "op": "newGroup",
+      "name": "05_OFFRES"
+    },
+    {
+      "op": "newGroup",
+      "name": "OFFRE_LEG1T",
+      "into": "05_OFFRES"
+    },
+    {
+      "op": "newGroup",
+      "name": "LOGO_LEG1T_MONO",
+      "into": "OFFRE_LEG1T"
+    },
+    {
+      "op": "placeImage",
+      "name": "LOGO LEG1T - original Layer 1.psd",
+      "into": "LOGO_LEG1T_MONO",
+      "path": "brands/leg1t/logos/Layer 1.psd",
+      "box": [
+        177,
+        600,
+        403,
+        871
+      ],
+      "fit": "contain"
+    },
+    {
+      "op": "invert",
+      "name": "INVERSER LEG1T (logo blanc)",
+      "above": "LOGO LEG1T - original Layer 1.psd",
+      "clip": true
+    },
+    {
+      "op": "solidColor",
+      "name": "TEINTE JAUNE LEG1T (a valider)",
+      "above": "INVERSER LEG1T (logo blanc)",
+      "color": [
+        245,
+        190,
+        0
+      ],
+      "blendMode": "MULTIPLY",
+      "clip": true
+    },
+    {
+      "op": "setProps",
+      "layer": "LOGO_LEG1T_MONO",
+      "blendMode": "SCREEN"
+    },
+    {
+      "op": "addText",
+      "name": "OFFRE LEG1T -30%",
+      "into": "OFFRE_LEG1T",
+      "text": "-30%",
+      "font": "Futura-CondensedExtraBold",
+      "size": 180,
+      "tracking": 0,
+      "justification": "center",
+      "x": 290,
+      "y": 990,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "toSmartObject",
+      "layer": "OFFRE LEG1T -30%",
+      "name": "OFFRE LEG1T -30% (objet dynamique)"
+    },
+    {
+      "op": "filter",
+      "layer": "OFFRE LEG1T -30% (objet dynamique)",
+      "type": "ripple",
+      "amount": 25,
+      "size": "medium"
+    },
+    {
+      "op": "addText",
+      "name": "OFFRE LEG1T SUR TOUTE LA SELECTION",
+      "into": "OFFRE_LEG1T",
+      "text": "SUR TOUTE LA SÉLECTION",
+      "font": "Gotham-Bold",
+      "size": 25,
+      "tracking": 80,
+      "justification": "center",
+      "x": 290,
+      "y": 1040,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "newGroup",
+      "name": "OFFRE_ATEMIT",
+      "into": "05_OFFRES"
+    },
+    {
+      "op": "newGroup",
+      "name": "LOGO_ATEMIT",
+      "into": "OFFRE_ATEMIT"
+    },
+    {
+      "op": "placeImage",
+      "name": "LOGO ATEMIT - original unnamed.png",
+      "into": "LOGO_ATEMIT",
+      "path": "brands/atemit/logos/unnamed.png",
+      "box": [
+        701,
+        684,
+        879,
+        802
+      ],
+      "fit": "contain"
+    },
+    {
+      "op": "solidColor",
+      "name": "TEINTE JAUNE ATEMIT (a valider)",
+      "above": "LOGO ATEMIT - original unnamed.png",
+      "color": [
+        245,
+        204,
+        5
+      ],
+      "clip": true
+    },
+    {
+      "op": "newGroup",
+      "name": "PACK_ETIQUETTE",
+      "into": "OFFRE_ATEMIT"
+    },
+    {
+      "op": "rect",
+      "name": "PACK aplat",
+      "into": "PACK_ETIQUETTE",
+      "rect": [
+        715,
+        818,
+        865,
+        852
+      ],
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "addText",
+      "name": "PACK texte",
+      "into": "PACK_ETIQUETTE",
+      "text": "PACK",
+      "font": "Gotham-BoldItalic",
+      "size": 28,
+      "tracking": 0,
+      "justification": "center",
+      "x": 790,
+      "y": 845,
+      "color": [
+        8,
+        55,
+        27
+      ]
+    },
+    {
+      "op": "addText",
+      "name": "PACK liste",
+      "into": "OFFRE_ATEMIT",
+      "text": "CEINTURE + BOXER + MARCEL",
+      "font": "Gotham-Bold",
+      "size": 22,
+      "tracking": 40,
+      "justification": "center",
+      "x": 790,
+      "y": 893,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "addText",
+      "name": "PRIX = 100 EUR",
+      "into": "OFFRE_ATEMIT",
+      "text": "= 100 €",
+      "font": "Futura-CondensedExtraBold",
+      "size": 128,
+      "tracking": 0,
+      "justification": "center",
+      "x": 790,
+      "y": 990,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "toSmartObject",
+      "layer": "PRIX = 100 EUR",
+      "name": "PRIX = 100 EUR (objet dynamique)"
+    },
+    {
+      "op": "filter",
+      "layer": "PRIX = 100 EUR (objet dynamique)",
+      "type": "ripple",
+      "amount": 25,
+      "size": "medium"
+    },
+    {
+      "op": "addText",
+      "name": "LE JOUR-J",
+      "into": "OFFRE_ATEMIT",
+      "text": "LE JOUR-J",
+      "font": "Gotham-Bold",
+      "size": 25,
+      "tracking": 80,
+      "justification": "center",
+      "x": 790,
+      "y": 1040,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "newGroup",
+      "name": "06_DATE"
+    },
+    {
+      "op": "addText",
+      "name": "DATE L1 SAMEDI",
+      "into": "06_DATE",
+      "text": "SAMEDI",
+      "font": "Gotham-Bold",
+      "size": 47,
+      "tracking": 110,
+      "justification": "left",
+      "x": 114.3,
+      "y": 1119,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "addText",
+      "name": "DATE L2 05 DECEMBRE",
+      "into": "06_DATE",
+      "text": "05 DÉCEMBRE",
+      "font": "Gotham-Bold",
+      "size": 47,
+      "tracking": 110,
+      "justification": "left",
+      "x": 113.5,
+      "y": 1172,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "addText",
+      "name": "HORAIRE",
+      "into": "06_DATE",
+      "text": "11H – 18H",
+      "font": "Gotham-Bold",
+      "size": 62,
+      "tracking": 60,
+      "justification": "left",
+      "x": 619.5,
+      "y": 1151,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "newGroup",
+      "name": "07_LIEU"
+    },
+    {
+      "op": "addText",
+      "name": "LIEU TITI PALACIO",
+      "into": "07_LIEU",
+      "text": "TITI PALACIO",
+      "font": "Gotham-Bold",
+      "size": 44,
+      "tracking": 60,
+      "justification": "left",
+      "x": 114.5,
+      "y": 1261,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "addText",
+      "name": "ADRESSE L1",
+      "into": "07_LIEU",
+      "text": "17 BOULEVARD MORLAND",
+      "font": "Gotham-Bold",
+      "size": 28,
+      "tracking": 0,
+      "justification": "left",
+      "x": 620.3,
+      "y": 1238,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    },
+    {
+      "op": "addText",
+      "name": "ADRESSE L2",
+      "into": "07_LIEU",
+      "text": "75004 PARIS",
+      "font": "Gotham-Bold",
+      "size": 28,
+      "tracking": 0,
+      "justification": "left",
+      "x": 619.1,
+      "y": 1273,
+      "color": [
+        245,
+        204,
+        5
+      ]
+    }
+  ]
+}

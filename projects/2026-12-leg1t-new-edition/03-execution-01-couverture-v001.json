@@ -1,0 +1,104 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v001/slide01_couverture.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v001/slide01_couverture.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '01_PHOTO'",
+    "image placée (objet dynamique) 'PHOTO image00012 (editorial-propre)'",
+    "groupe '02_TYPO'",
+    "image placée (objet dynamique) 'LOGO LEG1T - original Layer 1.psd'",
+    "propriétés 'LOGO LEG1T - original Layer 1.psd'",
+    "texte 'TITRE NEW EDITION' (DrukWide-Bold 92pt)",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "slide01_couverture.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "02_TYPO",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "TITRE NEW EDITION",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "NEW EDITION",
+            "font": "DrukWide-Bold",
+            "bounds": [
+              86,
+              1216,
+              995,
+              1288
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "LOGO LEG1T - original Layer 1.psd",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              830,
+              -30,
+              1056,
+              241
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "01_PHOTO",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "PHOTO image00012 (editorial-propre)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": true
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

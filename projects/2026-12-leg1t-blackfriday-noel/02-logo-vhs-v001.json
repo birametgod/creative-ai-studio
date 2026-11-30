@@ -1,0 +1,7 @@
+{"document":{"width":1080,"height":1350,"resolution":72,"background":[0,0,0],"name":"LEG1T_LOGO_BLANC_SUR_NOIR_v001"},
+ "operations":[
+  {"op":"newGroup","name":"LOGO_LEG1T_MONO"},
+  {"op":"placeImage","name":"LOGO LEG1T - original Layer 1.psd","into":"LOGO_LEG1T_MONO","path":"brands/leg1t/logos/Layer 1.psd","box":[159,182,921,1097],"fit":"contain"},
+  {"op":"invert","name":"INVERSER LEG1T (logo blanc)","above":"LOGO LEG1T - original Layer 1.psd","clip":true},
+  {"op":"setProps","layer":"LOGO_LEG1T_MONO","blendMode":"SCREEN"}
+ ]}

@@ -1,0 +1,116 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v004/slide08_base-binome-amelioree.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v004/carrousel/08.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '00_BASE_BINOME (non modifiee)'",
+    "image placée (objet dynamique) 'SLIDE 8 binome'",
+    "groupe '01_OMBRES_PORTEES'",
+    "tache diffuse 'OMBRE silhouette 1'",
+    "tache diffuse 'OMBRE silhouette 2'",
+    "tache diffuse 'OMBRE silhouette 3'",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "slide08_base-binome-amelioree.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "01_OMBRES_PORTEES",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "OMBRE silhouette 3",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 24,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              783,
+              1044,
+              1008,
+              1094
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "OMBRE silhouette 2",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 24,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              423,
+              1034,
+              632,
+              1084
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "OMBRE silhouette 1",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 24,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              150,
+              1037,
+              261,
+              1087
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "00_BASE_BINOME (non modifiee)",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "SLIDE 8 binome",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

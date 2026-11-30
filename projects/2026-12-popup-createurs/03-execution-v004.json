@@ -1,0 +1,693 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-popup-createurs/v004/popup-createurs_1080x1350_v004.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-popup-createurs/v004/popup-createurs_1080x1350_v004_preview.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '01_FOND'",
+    "tache diffuse 'HALO CENTRE'",
+    "calque pixel 'TEXTURE TRAME H'",
+    "filtre noise 30 sur 'TEXTURE TRAME H'",
+    "filtre motionBlur 6 sur 'TEXTURE TRAME H'",
+    "propriétés 'TEXTURE TRAME H'",
+    "calque pixel 'TEXTURE TRAME V'",
+    "filtre noise 30 sur 'TEXTURE TRAME V'",
+    "filtre motionBlur 6 sur 'TEXTURE TRAME V'",
+    "propriétés 'TEXTURE TRAME V'",
+    "groupe '02_PARTENAIRES'",
+    "groupe 'PLACEHOLDER_FOR_2_KULTUR'",
+    "aplat 'PLACEHOLDER aplat (globe v0)'",
+    "texte '[LOGO FOR 2 KULTUR À FOURNIR]' (HelveticaNeue-CondensedBold 22pt)",
+    "texte 'PARTENAIRE 1 FOR 2 KULTUR' (Gotham-Bold 26pt)",
+    "texte 'PARTENAIRE SEP 1 x' (Futura-Medium 56pt)",
+    "texte 'PARTENAIRE 2 ATEMIT' (Gotham-Bold 50pt)",
+    "texte 'PARTENAIRE SEP 2 x' (Futura-Medium 56pt)",
+    "texte 'PARTENAIRE 3 LEG1T' (Gotham-Bold 50pt)",
+    "groupe '03_TITRE_TRAME'",
+    "texte 'TITRE L1 POP-UP' (Futura-Bold 139pt)",
+    "texte 'TITRE L2 CREATEURS' (Futura-Bold 139pt)",
+    "masque trame (r=10, gris 180, trous) sur '03_TITRE_TRAME'",
+    "groupe '04_ONDES'",
+    "cercles 'ONDES r40 (4px)' (1)",
+    "cercles 'ONDES r67-93 (6px)' (2)",
+    "cercles 'ONDES r120-174 (8px)' (3)",
+    "cercles 'ONDES r200-307 (10px)' (5)",
+    "cercles 'ONDES r334-387 (11px)' (3)",
+    "masque rectangulaire sur '04_ONDES'",
+    "groupe '05_OFFRES'",
+    "texte 'OFFRE -30%' (Futura-CondensedExtraBold 210pt)",
+    "texte 'OFFRE SUR TOUTE LA SELECTION' (Gotham-Bold 28pt)",
+    "groupe 'PACK_ETIQUETTE'",
+    "aplat 'PACK aplat'",
+    "texte 'PACK texte' (Gotham-BoldItalic 32pt)",
+    "groupe 'PACK_LISTE'",
+    "texte 'PACK liste L1 CEINTURE' (Gotham-Bold 40pt)",
+    "texte 'PACK liste L2 + BOXER' (Gotham-Bold 40pt)",
+    "texte 'PACK liste L3 + MARCEL' (Gotham-Bold 40pt)",
+    "groupe 'PRIX_BLOC'",
+    "aplat 'PRIX aplat'",
+    "texte 'PRIX = 100 EUR' (Futura-Bold 64pt)",
+    "texte 'LE JOUR-J' (Gotham-Bold 28pt)",
+    "groupe '06_DATE'",
+    "texte 'DATE L1 SAMEDI' (Gotham-Bold 47pt)",
+    "texte 'DATE L2 05 DECEMBRE' (Gotham-Bold 47pt)",
+    "texte 'HORAIRE' (Gotham-Bold 62pt)",
+    "groupe '07_LIEU'",
+    "texte 'LIEU TITI PALACIO' (Gotham-Bold 44pt)",
+    "texte 'ADRESSE L1' (Gotham-Bold 28pt)",
+    "texte 'ADRESSE L2' (Gotham-Bold 28pt)",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "popup-createurs_1080x1350_v004.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "07_LIEU",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "ADRESSE L2",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "75004 PARIS",
+            "font": "Gotham-Bold",
+            "bounds": [
+              621,
+              1250,
+              807,
+              1271
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "ADRESSE L1",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "17 BOULEVARD MORLAND",
+            "font": "Gotham-Bold",
+            "bounds": [
+              621,
+              1215,
+              1001,
+              1236
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "LIEU TITI PALACIO",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "TITI PALACIO",
+            "font": "Gotham-Bold",
+            "bounds": [
+              116,
+              1226,
+              447,
+              1259
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "06_DATE",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "HORAIRE",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "11H – 18H",
+            "font": "Gotham-Bold",
+            "bounds": [
+              621,
+              1104,
+              926,
+              1149
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "DATE L2 05 DECEMBRE",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "05 DÉCEMBRE",
+            "font": "Gotham-Bold",
+            "bounds": [
+              116,
+              1125,
+              515,
+              1170
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "DATE L1 SAMEDI",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "SAMEDI",
+            "font": "Gotham-Bold",
+            "bounds": [
+              115,
+              1082,
+              328,
+              1117
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "05_OFFRES",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "LE JOUR-J",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "LE JOUR-J",
+            "font": "Gotham-Bold",
+            "bounds": [
+              729,
+              1007,
+              896,
+              1028
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "PRIX_BLOC",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "PASSTHROUGH",
+            "children": [
+              {
+                "name": "PRIX = 100 EUR",
+                "kind": "text",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "text": "= 100 €",
+                "font": "Futura-Bold",
+                "bounds": [
+                  687,
+                  923,
+                  932,
+                  975
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PRIX aplat",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  648,
+                  905,
+                  972,
+                  993
+                ],
+                "hasLayerMask": false
+              }
+            ]
+          },
+          {
+            "name": "PACK_LISTE",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "PASSTHROUGH",
+            "children": [
+              {
+                "name": "PACK liste L3 + MARCEL",
+                "kind": "text",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "text": "+ MARCEL",
+                "font": "Gotham-Bold",
+                "bounds": [
+                  682,
+                  858,
+                  927,
+                  888
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PACK liste L2 + BOXER",
+                "kind": "text",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "text": "+ BOXER",
+                "font": "Gotham-Bold",
+                "bounds": [
+                  682,
+                  818,
+                  892,
+                  848
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PACK liste L1 CEINTURE",
+                "kind": "text",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "text": "CEINTURE",
+                "font": "Gotham-Bold",
+                "bounds": [
+                  683,
+                  778,
+                  926,
+                  808
+                ],
+                "hasLayerMask": false
+              }
+            ]
+          },
+          {
+            "name": "PACK_ETIQUETTE",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "PASSTHROUGH",
+            "children": [
+              {
+                "name": "PACK texte",
+                "kind": "text",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "text": "PACK",
+                "font": "Gotham-BoldItalic",
+                "bounds": [
+                  698,
+                  736,
+                  794,
+                  760
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PACK aplat",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  669,
+                  729,
+                  823,
+                  767
+                ],
+                "hasLayerMask": false
+              }
+            ]
+          },
+          {
+            "name": "OFFRE SUR TOUTE LA SELECTION",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "SUR TOUTE LA SÉLECTION",
+            "font": "Gotham-Bold",
+            "bounds": [
+              128,
+              956,
+              563,
+              983
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "OFFRE -30%",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "-30%",
+            "font": "Futura-CondensedExtraBold",
+            "bounds": [
+              112,
+              769,
+              574,
+              940
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "04_ONDES",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "ONDES r334-387 (11px)",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              148,
+              223,
+              932,
+              1007
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "ONDES r200-307 (10px)",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              228,
+              303,
+              852,
+              927
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "ONDES r120-174 (8px)",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              362,
+              437,
+              718,
+              793
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "ONDES r67-93 (6px)",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              444,
+              519,
+              636,
+              711
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "ONDES r40 (4px)",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              498,
+              573,
+              582,
+              657
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "03_TITRE_TRAME",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "TITRE L2 CREATEURS",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "CRÉATEURS",
+            "font": "Futura-Bold",
+            "bounds": [
+              130,
+              356,
+              950,
+              504
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "TITRE L1 POP-UP",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "POP-UP",
+            "font": "Futura-Bold",
+            "bounds": [
+              263,
+              236,
+              817,
+              347
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "02_PARTENAIRES",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "PARTENAIRE 3 LEG1T",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "LEG1T®",
+            "font": "Gotham-Bold",
+            "bounds": [
+              800,
+              128,
+              992,
+              165
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "PARTENAIRE SEP 2 x",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "×",
+            "font": "Futura-Medium",
+            "bounds": [
+              726,
+              133,
+              752,
+              159
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "PARTENAIRE 2 ATEMIT",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "ATéMiT®",
+            "font": "Gotham-Bold",
+            "bounds": [
+              446,
+              125,
+              673,
+              165
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "PARTENAIRE SEP 1 x",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "×",
+            "font": "Futura-Medium",
+            "bounds": [
+              372,
+              133,
+              398,
+              159
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "PARTENAIRE 1 FOR 2 KULTUR",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "FOR 2 KULTUR®",
+            "font": "Gotham-Bold",
+            "bounds": [
+              98,
+              145,
+              314,
+              165
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "PLACEHOLDER_FOR_2_KULTUR",
+            "kind": "group",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "PASSTHROUGH",
+            "children": [
+              {
+                "name": "[LOGO FOR 2 KULTUR À FOURNIR]",
+                "kind": "text",
+                "visible": true,
+                "opacity": 100,
+                "blendMode": "NORMAL",
+                "text": "[LOGO FOR 2 KULTUR À FOURNIR]",
+                "font": "HelveticaNeue-CondensedBold",
+                "bounds": [
+                  108,
+                  68,
+                  306,
+                  116
+                ],
+                "hasLayerMask": false
+              },
+              {
+                "name": "PLACEHOLDER aplat (globe v0)",
+                "kind": "normal",
+                "visible": true,
+                "opacity": 14,
+                "blendMode": "NORMAL",
+                "bounds": [
+                  88,
+                  64,
+                  324,
+                  192
+                ],
+                "hasLayerMask": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "01_FOND",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "TEXTURE TRAME V",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 35,
+            "blendMode": "OVERLAY",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "TEXTURE TRAME H",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 35,
+            "blendMode": "OVERLAY",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "HALO CENTRE",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 70,
+            "blendMode": "NORMAL",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

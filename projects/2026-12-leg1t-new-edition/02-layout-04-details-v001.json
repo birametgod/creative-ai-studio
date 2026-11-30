@@ -1,0 +1,71 @@
+{
+ "document": {
+  "width": 1080,
+  "height": 1350,
+  "resolution": 72,
+  "background": [
+   255,
+   255,
+   255
+  ],
+  "name": "NE_04_DETAILS_v001"
+ },
+ "operations": [
+  {
+   "op": "newGroup",
+   "name": "01_DETAILS"
+  },
+  {
+   "op": "placeImage",
+   "name": "DOS DEBARDEUR ATEMIT (image00004)",
+   "into": "01_DETAILS",
+   "path": "assets/leg1t/new-edition/editorial-propre/image00004.jpg",
+   "box": [
+    0,
+    0,
+    530,
+    665
+   ],
+   "fit": "cover"
+  },
+  {
+   "op": "placeImage",
+   "name": "ETIQUETTE DOS (image00005)",
+   "into": "01_DETAILS",
+   "path": "assets/leg1t/new-edition/editorial-propre/image00005.jpg",
+   "box": [
+    550,
+    0,
+    1080,
+    665
+   ],
+   "fit": "cover"
+  },
+  {
+   "op": "placeImage",
+   "name": "TEXTE BRODE PANTALON (image00061)",
+   "into": "01_DETAILS",
+   "path": "assets/leg1t/new-edition/editorial-propre/image00061.jpg",
+   "box": [
+    0,
+    685,
+    530,
+    1350
+   ],
+   "fit": "cover"
+  },
+  {
+   "op": "placeImage",
+   "name": "MOTIF PANTALON CREME (image00091)",
+   "into": "01_DETAILS",
+   "path": "assets/leg1t/new-edition/editorial-propre/image00091.jpg",
+   "box": [
+    550,
+    685,
+    1080,
+    1350
+   ],
+   "fit": "cover"
+  }
+ ]
+}

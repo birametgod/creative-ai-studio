@@ -1,0 +1,89 @@
+{
+ "document": {
+  "width": 1080,
+  "height": 1350,
+  "resolution": 72,
+  "background": [
+   255,
+   255,
+   255
+  ],
+  "name": "NE_01_COUVERTURE_v003"
+ },
+ "operations": [
+  {
+   "op": "newGroup",
+   "name": "01_PHOTO"
+  },
+  {
+   "op": "placeImage",
+   "name": "PHOTO image00012 (editorial-propre)",
+   "into": "01_PHOTO",
+   "path": "assets/leg1t/new-edition/editorial-propre/image00012.jpg",
+   "box": [
+    0,
+    0,
+    1080,
+    1350
+   ],
+   "fit": "cover",
+   "valign": "top"
+  },
+  {
+   "op": "newGroup",
+   "name": "02_TYPO"
+  },
+  {
+   "op": "placeImage",
+   "name": "LOGO LEG1T - original Layer 1.psd",
+   "path": "brands/leg1t/logos/Layer 1.psd",
+   "box": [
+    830,
+    -30,
+    1056,
+    241
+   ],
+   "fit": "contain",
+   "into": "02_TYPO"
+  },
+  {
+   "op": "setProps",
+   "layer": "LOGO LEG1T - original Layer 1.psd",
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "addText",
+   "name": "TITRE L1 NEW",
+   "into": "02_TYPO",
+   "text": "NEW",
+   "font": "DrukWide-Bold",
+   "size": 82,
+   "tracking": 0,
+   "justification": "right",
+   "x": 1020,
+   "y": 1168,
+   "color": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "op": "addText",
+   "name": "TITRE L2 EDITION",
+   "into": "02_TYPO",
+   "text": "EDITION",
+   "font": "DrukWide-Bold",
+   "size": 82,
+   "tracking": 0,
+   "justification": "right",
+   "x": 1020,
+   "y": 1268,
+   "color": [
+    20,
+    20,
+    20
+   ]
+  }
+ ]
+}

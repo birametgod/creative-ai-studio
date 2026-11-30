@@ -1,0 +1,13 @@
+# Brief
+- Marque :
+- Projet / objectif :
+- Audience / message :
+- Supports et dimensions :
+- Assets originaux :
+- Références et ce qu’il faut en retenir :
+- Textes exacts / crédits :
+- Éléments à préserver :
+- Look / lumière / palette :
+- Livrables attendus :
+- Logiciels disponibles :
+- Critères de validation :

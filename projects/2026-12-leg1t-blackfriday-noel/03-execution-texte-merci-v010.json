@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-blackfriday-noel/v010/story-merci/texte-merci_blanc-sur-noir_v010.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-blackfriday-noel/v010/story-merci/texte-merci_blanc-sur-noir_v010.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "texte 'MERCI L1' (Gotham-Bold 30pt)",
+    "texte 'MERCI L2' (Gotham-Bold 30pt)",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "texte-merci_blanc-sur-noir_v010.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "MERCI L2",
+        "kind": "text",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "text": "NOS PIÈCES CETTE ANNÉE",
+        "font": "Gotham-Bold",
+        "bounds": [
+          315,
+          1026,
+          768,
+          1055
+        ],
+        "hasLayerMask": false
+      },
+      {
+        "name": "MERCI L1",
+        "kind": "text",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "text": "MERCI À TOUS CEUX QUI ONT PORTÉ",
+        "font": "Gotham-Bold",
+        "bounds": [
+          224,
+          982,
+          859,
+          1011
+        ],
+        "hasLayerMask": false
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

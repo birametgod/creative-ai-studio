@@ -1,0 +1,186 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v005/slide09.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v005/carrousel/09.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '00_BASE_BINOME (nettete legere, positions inchangees)'",
+    "image placée (objet dynamique) 'SLIDE 9 binome (unsharp 0.6)'",
+    "groupe '01_OMBRES_PORTEES'",
+    "tache diffuse 'OMBRE silhouette 1'",
+    "groupe '02_COLLAB'",
+    "image placée (objet dynamique) 'LOGO LEG1T - original Layer 1.psd'",
+    "propriétés 'LOGO LEG1T - original Layer 1.psd'",
+    "texte 'x' (Futura-Medium 44pt)",
+    "image placée (objet dynamique) 'LOGO ATEMIT - original unnamed.png'",
+    "couleur unie 'TEINTE NOIRE ATEMIT (a valider)' (écrêtée)",
+    "groupe '03_CONTACT'",
+    "texte 'DM' (Gotham-Bold 38pt)",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "slide09.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "03_CONTACT",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "DM",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "DM @shoplegitstoree",
+            "font": "Gotham-Bold",
+            "bounds": [
+              330,
+              1234,
+              753,
+              1269
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "02_COLLAB",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "TEINTE NOIRE ATEMIT (a valider)",
+            "kind": "solidfill",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": true
+          },
+          {
+            "name": "LOGO ATEMIT - original unnamed.png",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              611,
+              90,
+              770,
+              195
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "x",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "×",
+            "font": "Futura-Medium",
+            "bounds": [
+              537,
+              130,
+              558,
+              150
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "LOGO LEG1T - original Layer 1.psd",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              299,
+              15,
+              501,
+              257
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "01_OMBRES_PORTEES",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "OMBRE silhouette 1",
+            "kind": "normal",
+            "visible": true,
+            "opacity": 24,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              412,
+              1030,
+              628,
+              1080
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "00_BASE_BINOME (nettete legere, positions inchangees)",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "SLIDE 9 binome (unsharp 0.6)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              0,
+              0,
+              1080,
+              1350
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

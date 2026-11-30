@@ -1,0 +1,185 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v001/slide02_gamme.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v001/slide02_gamme.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '01_TYPO'",
+    "image placée (objet dynamique) 'LOGO LEG1T - original Layer 1.psd'",
+    "propriétés 'LOGO LEG1T - original Layer 1.psd'",
+    "texte 'TITRE NEW EDITION' (DrukWide-Bold 64pt)",
+    "groupe '02_GAMME'",
+    "image placée (objet dynamique) 'SILHOUETTE 1 creme (lookbook binome)'",
+    "propriétés 'SILHOUETTE 1 creme (lookbook binome)'",
+    "image placée (objet dynamique) 'SILHOUETTE 2 blanc (lookbook binome)'",
+    "propriétés 'SILHOUETTE 2 blanc (lookbook binome)'",
+    "image placée (objet dynamique) 'SILHOUETTE 3 marron (lookbook binome)'",
+    "propriétés 'SILHOUETTE 3 marron (lookbook binome)'",
+    "image placée (objet dynamique) 'SILHOUETTE 4 rouge (lookbook binome)'",
+    "propriétés 'SILHOUETTE 4 rouge (lookbook binome)'",
+    "image placée (objet dynamique) 'SILHOUETTE 5 vert (lookbook binome)'",
+    "propriétés 'SILHOUETTE 5 vert (lookbook binome)'",
+    "image placée (objet dynamique) 'SILHOUETTE 6 bleu-ciel (lookbook binome)'",
+    "propriétés 'SILHOUETTE 6 bleu-ciel (lookbook binome)'",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "slide02_gamme.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "02_GAMME",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "SILHOUETTE 6 bleu-ciel (lookbook binome)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              889,
+              440,
+              1067,
+              1000
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "SILHOUETTE 5 vert (lookbook binome)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              717,
+              440,
+              889,
+              1000
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "SILHOUETTE 4 rouge (lookbook binome)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              524,
+              440,
+              732,
+              1000
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "SILHOUETTE 3 marron (lookbook binome)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              359,
+              440,
+              546,
+              1000
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "SILHOUETTE 2 blanc (lookbook binome)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              198,
+              440,
+              357,
+              1000
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "SILHOUETTE 1 creme (lookbook binome)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              21,
+              440,
+              184,
+              1000
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "01_TYPO",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "TITRE NEW EDITION",
+            "kind": "text",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "text": "NEW EDITION",
+            "font": "DrukWide-Bold",
+            "bounds": [
+              224,
+              281,
+              856,
+              331
+            ],
+            "hasLayerMask": false
+          },
+          {
+            "name": "LOGO LEG1T - original Layer 1.psd",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "MULTIPLY",
+            "bounds": [
+              427,
+              -20,
+              653,
+              251
+            ],
+            "hasLayerMask": false
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

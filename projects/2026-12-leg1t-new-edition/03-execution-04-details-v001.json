@@ -1,0 +1,106 @@
+{
+  "ok": true,
+  "psd": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v001/slide04_details.psd",
+  "png": "/Users/mac/creative-ai-studio/exports/2026-12-leg1t-new-edition/v001/slide04_details.png",
+  "operations": [
+    "document 1080x1350 @72ppi sRGB",
+    "fond uni",
+    "groupe '01_DETAILS'",
+    "image placée (objet dynamique) 'DOS DEBARDEUR ATEMIT (image00004)'",
+    "image placée (objet dynamique) 'ETIQUETTE DOS (image00005)'",
+    "image placée (objet dynamique) 'TEXTE BRODE PANTALON (image00061)'",
+    "image placée (objet dynamique) 'MOTIF PANTALON CREME (image00091)'",
+    "PSD enregistré",
+    "aperçu PNG exporté"
+  ],
+  "document": {
+    "name": "slide04_details.psd",
+    "width": 1080,
+    "height": 1350,
+    "resolution": 72,
+    "mode": "RGB",
+    "bitsPerChannel": "EIGHT",
+    "colorProfile": "sRGB IEC61966-2.1",
+    "layers": [
+      {
+        "name": "01_DETAILS",
+        "kind": "group",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "PASSTHROUGH",
+        "children": [
+          {
+            "name": "MOTIF PANTALON CREME (image00091)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              550,
+              685,
+              1080,
+              1350
+            ],
+            "hasLayerMask": true
+          },
+          {
+            "name": "TEXTE BRODE PANTALON (image00061)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              0,
+              685,
+              530,
+              1350
+            ],
+            "hasLayerMask": true
+          },
+          {
+            "name": "ETIQUETTE DOS (image00005)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              550,
+              0,
+              1080,
+              665
+            ],
+            "hasLayerMask": true
+          },
+          {
+            "name": "DOS DEBARDEUR ATEMIT (image00004)",
+            "kind": "smartobject",
+            "visible": true,
+            "opacity": 100,
+            "blendMode": "NORMAL",
+            "bounds": [
+              0,
+              0,
+              530,
+              665
+            ],
+            "hasLayerMask": true
+          }
+        ]
+      },
+      {
+        "name": "Background",
+        "kind": "normal",
+        "visible": true,
+        "opacity": 100,
+        "blendMode": "NORMAL",
+        "bounds": [
+          0,
+          0,
+          1080,
+          1350
+        ],
+        "hasLayerMask": false
+      }
+    ]
+  }
+}

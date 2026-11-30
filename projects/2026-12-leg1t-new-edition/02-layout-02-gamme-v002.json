@@ -1,0 +1,166 @@
+{
+ "document": {
+  "width": 1080,
+  "height": 1350,
+  "resolution": 72,
+  "background": [
+   255,
+   255,
+   255
+  ],
+  "name": "NE_02_GAMME_v002"
+ },
+ "operations": [
+  {
+   "op": "newGroup",
+   "name": "01_TYPO"
+  },
+  {
+   "op": "placeImage",
+   "name": "LOGO LEG1T - original Layer 1.psd",
+   "path": "brands/leg1t/logos/Layer 1.psd",
+   "box": [
+    427,
+    -20,
+    653,
+    251
+   ],
+   "fit": "contain",
+   "into": "01_TYPO"
+  },
+  {
+   "op": "setProps",
+   "layer": "LOGO LEG1T - original Layer 1.psd",
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "addText",
+   "name": "TITRE NEW EDITION",
+   "into": "01_TYPO",
+   "text": "NEW EDITION",
+   "font": "DrukWide-Bold",
+   "size": 64,
+   "tracking": 0,
+   "justification": "center",
+   "x": 540,
+   "y": 360,
+   "color": [
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "op": "newGroup",
+   "name": "02_GAMME"
+  },
+  {
+   "op": "placeImage",
+   "name": "SILHOUETTE 1 creme (lookbook binome)",
+   "into": "02_GAMME",
+   "path": "assets/derived/leg1t/new-edition/lineup_1_creme.png",
+   "box": [
+    -5,
+    480,
+    235,
+    1080
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "setProps",
+   "layer": "SILHOUETTE 1 creme (lookbook binome)",
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "placeImage",
+   "name": "SILHOUETTE 2 blanc (lookbook binome)",
+   "into": "02_GAMME",
+   "path": "assets/derived/leg1t/new-edition/lineup_2_blanc.png",
+   "box": [
+    165,
+    480,
+    405,
+    1080
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "setProps",
+   "layer": "SILHOUETTE 2 blanc (lookbook binome)",
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "placeImage",
+   "name": "SILHOUETTE 3 marron (lookbook binome)",
+   "into": "02_GAMME",
+   "path": "assets/derived/leg1t/new-edition/lineup_3_marron.png",
+   "box": [
+    335,
+    480,
+    575,
+    1080
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "setProps",
+   "layer": "SILHOUETTE 3 marron (lookbook binome)",
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "placeImage",
+   "name": "SILHOUETTE 4 rouge (lookbook binome)",
+   "into": "02_GAMME",
+   "path": "assets/derived/leg1t/new-edition/lineup_4_rouge.png",
+   "box": [
+    505,
+    480,
+    745,
+    1080
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "setProps",
+   "layer": "SILHOUETTE 4 rouge (lookbook binome)",
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "placeImage",
+   "name": "SILHOUETTE 5 vert (lookbook binome)",
+   "into": "02_GAMME",
+   "path": "assets/derived/leg1t/new-edition/lineup_5_vert.png",
+   "box": [
+    675,
+    480,
+    915,
+    1080
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "setProps",
+   "layer": "SILHOUETTE 5 vert (lookbook binome)",
+   "blendMode": "MULTIPLY"
+  },
+  {
+   "op": "placeImage",
+   "name": "SILHOUETTE 6 bleu-ciel (lookbook binome)",
+   "into": "02_GAMME",
+   "path": "assets/derived/leg1t/new-edition/lineup_6_bleu-ciel.png",
+   "box": [
+    845,
+    480,
+    1085,
+    1080
+   ],
+   "fit": "contain"
+  },
+  {
+   "op": "setProps",
+   "layer": "SILHOUETTE 6 bleu-ciel (lookbook binome)",
+   "blendMode": "MULTIPLY"
+  }
+ ]
+}
