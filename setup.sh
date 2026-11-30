@@ -1,13 +1,13 @@
 #!/bin/bash
 # Installation du studio LEG1T × ATéMiT sur un Mac collaborateur.
-# Relie assets/ et exports/ au dossier Google Drive « Studio LEG1T ».
+# Relie assets/ et exports/ au dossier Google Drive « Studio LEG1T & ATÉMIT ».
 # Ne supprime jamais de fichier : un vrai dossier non vide est renommé en sauvegarde.
 #
 # Usage : ./setup.sh            (depuis le dossier du studio)
-# Option : STUDIO_DRIVE_DIR="/chemin/vers/Studio LEG1T" ./setup.sh   (chemin forcé)
+# Option : STUDIO_DRIVE_DIR="/chemin/vers/Studio LEG1T & ATÉMIT" ./setup.sh   (chemin forcé)
 
 set -u
-STUDIO_NAME="Studio LEG1T"
+STUDIO_NAME="Studio LEG1T & ATÉMIT"
 CLOUD="${CLOUD_STORAGE_DIR:-$HOME/Library/CloudStorage}"
 cd "$(dirname "$0")" || exit 1
 ROOT="$(pwd)"
