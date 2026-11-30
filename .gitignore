@@ -1,7 +1,7 @@
 # Médias lourds et originaux : partagés via Google Drive (liens symboliques), jamais via Git
 /assets
 /exports
-/*.backup/
+/*.backup*/
 
 # Réglages et secrets personnels
 .claude/settings.local.json

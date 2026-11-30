@@ -10,14 +10,11 @@ Le dépôt Git contient la méthode : `CLAUDE.md`, `.claude/` (agents et skills)
 3. **Médias** : les médias sont dans le dossier Google Drive `Studio LEG1T` (contenant `assets/` et `exports/`).
    - Installer Google Drive pour ordinateur, se connecter, et choisir « Dupliquer les fichiers » dans les préférences (Photoshop et ffmpeg ont besoin des fichiers en local).
    - Sur drive.google.com → « Partagés avec moi » → clic droit sur `Studio LEG1T` → **Organiser → Ajouter un raccourci** → « Mon Drive ».
-   - Dans le dossier du studio cloné, créer les liens (remplacer `<compte>` par votre adresse Google) :
+   - Dans le dossier du studio cloné, lancer :
    ```sh
-   D="$HOME/Library/CloudStorage/GoogleDrive-<compte>/My Drive/Studio LEG1T"
-   ls "$D"            # doit afficher : assets  exports
-   ln -s "$D/assets"  assets
-   ln -s "$D/exports" exports
+   ./setup.sh
    ```
-   - Vérifier : `ls assets/ exports/` liste les dossiers de marques et de projets.
+     Le script trouve le dossier Drive, crée (ou répare) les liens `assets` et `exports`, vérifie les outils installés et affiche « ✅ Studio prêt ». Il ne supprime aucun fichier : un dossier existant non vide est conservé en `*.backup-<date>`. En cas d'erreur, il explique quoi faire ; on peut aussi demander à Claude : « lance ./setup.sh et corrige ce qui bloque ».
 4. **Prérequis locaux** (voir `integrations/README.md`) :
    - Node.js 20+ pour les ponts ;
    - Photoshop 2023 (24.7.3) : seule version testée du pont `integrations/photoshop/`. Sur une autre version, refaire le test de fumée dans `exports/_integration-tests/` avant toute production ;
